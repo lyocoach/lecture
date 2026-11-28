@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>리오의 조직연구소 · 기업 교육 의뢰 안내</title>
+<meta name="description" content="리오의 조직연구소 리오 코치의 기업·기관 교육 과정 안내. 리더십·조직문화, 소통·스피치·매너, 채용·면접, AI 활용 교육. 과정·대상·시간·진행 방식·문의 방법을 한 페이지에 담았습니다.">
+<meta property="og:title" content="리오의 조직연구소 · 기업 교육 의뢰 안내">
+<meta property="og:description" content="사람의 성장이 조직의 성장이 되도록. 과정·대상·시간·진행 방식을 한 페이지에서 확인하세요.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --navy:#0B1B33;--navy-2:#12284A;--ink:#16213A;--muted:#4E5A73;--line:#E3E8F0;
+  --bg:#FFFFFF;--bg-alt:#F4F6FA;--accent:#3CC8B4;--accent-ink:#0B7A6E;--accent-soft:#E3F7F4;
+  --kakao:#FEE500;--radius:18px;--ease:cubic-bezier(.2,.7,.2,1);color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg);font-size:17px;line-height:1.75;word-break:keep-all;overflow-wrap:break-word;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3,h4,p,figure{margin:0}
+ul,ol,dl,dd{margin:0;padding:0}
+li{list-style:none}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 24px}
+.net{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ico{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* 위쪽 메뉴 */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 24px;color:#fff;transition:background .3s,box-shadow .3s,color .3s}
+.topbar.solid{background:rgba(255,255,255,.96);color:var(--ink);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(8px)}
+.brand{font-weight:800;font-size:18px;text-decoration:none;white-space:nowrap}
+.brand span{margin-left:8px;font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em}
+.topbar.solid .brand span{color:var(--accent-ink)}
+.menu{display:flex;gap:24px;font-size:16px;font-weight:500}
+.menu a{text-decoration:none;opacity:.88}
+.menu a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.top-cta{padding:9px 18px!important;font-size:15px!important}
+
+/* 버튼 */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;font-size:16px;font-weight:700;text-decoration:none;border:1px solid transparent;cursor:pointer;background:none;transition:transform .2s var(--ease),background .2s,box-shadow .2s,border-color .2s}
+.btn .ico{font-size:20px}
+.btn-accent{background:var(--accent);color:#04211D}
+.btn-accent:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(60,200,180,.35)}
+.btn-line{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-line:hover{border-color:#fff;background:rgba(255,255,255,.07)}
+.btn-dark{border-color:var(--line);color:var(--ink);background:#fff}
+.btn-dark:hover{border-color:var(--accent-ink);color:var(--accent-ink)}
+.btn-kakao{background:var(--kakao);color:#191600}
+.btn-lg{padding:16px 30px;font-size:18px}
+
+/* 첫 화면 */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0E2342 0%,var(--navy) 60%,#081428 100%);color:#fff;padding:140px 0 88px}
+.hero-inner{position:relative}
+.eyebrow{color:var(--accent);font-weight:700;font-size:16px;letter-spacing:.04em}
+.hero h1{font-size:clamp(36px,6.4vw,66px);font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-top:14px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-line{margin-top:20px;font-size:clamp(18px,2.3vw,21px);color:rgba(255,255,255,.88);max-width:30em}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:52px}
+.trust li{padding:20px 22px;border-radius:var(--radius);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);line-height:1.3}
+.trust .ico{font-size:26px;color:var(--accent);stroke-width:1.6}
+.trust b{display:block;margin-top:10px;font-size:clamp(24px,3vw,32px);font-weight:800;letter-spacing:-.01em;color:#fff}
+.trust b span{color:var(--accent)}
+.trust small{display:block;margin-top:4px;font-size:15px;font-weight:500;color:rgba(255,255,255,.72)}
+
+/* 공통 섹션 */
+.section{padding:100px 0;scroll-margin-top:60px}
+.section.alt{background:var(--bg-alt)}
+.section.dark{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.kicker{color:var(--accent-ink);font-weight:700;font-size:14px;letter-spacing:.16em}
+.dark .kicker{color:var(--accent)}
+.section h2{margin-top:10px;font-size:clamp(28px,4vw,40px);font-weight:800;letter-spacing:-.02em;line-height:1.3}
+.lead{margin-top:14px;color:var(--muted);font-size:18px;max-width:40em}
+.dark .lead{color:rgba(255,255,255,.78)}
+.reveal{opacity:1}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* 고민 */
+.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.pain{display:flex;flex-direction:column;gap:14px;text-decoration:none;padding:24px;border-radius:var(--radius);background:#fff;border:1px solid var(--line);transition:transform .3s var(--ease),border-color .3s,box-shadow .3s}
+.pain:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 14px 30px rgba(11,27,51,.08)}
+.pain .pi{width:48px;height:48px;border-radius:14px;background:var(--accent-soft);color:var(--accent-ink);display:grid;place-items:center}
+.pain .pi .ico{font-size:26px}
+.pain q{font-weight:700;font-size:18px;quotes:"“" "”";line-height:1.55;flex:1}
+.pain span{font-size:15px;color:var(--accent-ink);font-weight:700}
+
+/* 과정 */
+.gtabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.gtabs a{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;text-decoration:none;font-weight:700;font-size:16px;transition:border-color .2s,color .2s}
+.gtabs a:hover{border-color:var(--accent-ink);color:var(--accent-ink)}
+.gtabs .ico{font-size:20px;color:var(--accent-ink)}
+.group{margin:52px 0 18px;font-size:22px;font-weight:800;display:flex;align-items:center;gap:12px;scroll-margin-top:76px}
+.group .gi{width:44px;height:44px;border-radius:12px;background:var(--navy);color:var(--accent);display:grid;place-items:center}
+.group .gi .ico{font-size:24px}
+.group::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;grid-auto-flow:dense}
+.course{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;scroll-margin-top:76px;transition:border-color .3s,box-shadow .3s}
+.course:hover{border-color:#BFE9E2;box-shadow:0 14px 30px rgba(11,27,51,.07)}
+.course[open]{grid-column:1/-1;border-color:#BFE9E2;box-shadow:0 18px 40px rgba(11,27,51,.08)}
+.course summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:132px 1fr auto;gap:20px;align-items:center;padding:18px 20px 18px 18px}
+.course summary::-webkit-details-marker{display:none}
+.thumb{width:132px;height:132px;border-radius:14px;object-fit:cover;background:var(--navy)}
+.no{display:block;font-size:14px;font-weight:800;color:var(--accent-ink);letter-spacing:.06em}
+.course h3{font-size:21px;line-height:1.4;margin-top:2px}
+.course h3 small{display:block;font-size:15px;font-weight:600;color:var(--muted)}
+.course .one{color:var(--muted);font-size:16px;margin-top:6px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.course[open] .one{display:block}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tags i{font-style:normal;font-size:14px;font-weight:600;color:var(--accent-ink);background:var(--accent-soft);border-radius:999px;padding:3px 11px}
+.chev{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:15px;color:var(--muted);transition:transform .3s var(--ease)}
+.course[open] .chev{transform:rotate(180deg)}
+.course .body{padding:6px 28px 28px 170px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.course .body h4{font-size:15px;color:var(--accent-ink);letter-spacing:.04em;margin-bottom:6px}
+.course .body p,.course .body li{font-size:16.5px}
+.course .body ul li{position:relative;padding-left:16px;margin-top:4px}
+.course .body ul li::before{content:"";position:absolute;left:0;top:.78em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.note-lv{grid-column:1/-1;background:#EAF8F5;border:1px solid #BFE9E2;border-radius:12px;padding:12px 16px;font-size:16px!important;font-weight:600;color:var(--accent-ink)}
+.forms{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.form-card{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:var(--bg-alt)}
+.form-card b{display:block;font-size:17px}
+.form-card span{display:block;font-size:15.5px;color:var(--muted);margin-top:4px}
+.course-cta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.course-cta .btn{padding:11px 22px;font-size:16px}
+
+/* 현장 */
+.field{display:grid;grid-template-columns:repeat(3,minmax(0,320px));gap:14px;margin-top:34px}
+.field figure{border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.field img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.field figcaption{padding:10px 14px;font-size:15px;font-weight:700}
+
+/* 강사 프로필 카드 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.stats li{padding:16px;border-radius:16px;background:var(--navy);color:#fff;text-align:center}
+.stats b{display:block;font-size:26px;font-weight:800;line-height:1.2}
+.stats b span{color:var(--accent);font-size:.75em}
+.stats small{display:block;font-size:14.5px;color:rgba(255,255,255,.75);margin-top:2px}
+.profile{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.pcard{padding:20px 22px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.pcard h4{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--accent-ink);letter-spacing:.04em;margin-bottom:8px}
+.pcard h4 .ico{font-size:20px}
+.pcard p{font-size:16.5px}
+.pcard p small{display:block;font-size:15px;color:var(--muted)}
+.pcard .thesis{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:16px}
+.certs{margin-top:14px;padding:22px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.certs > h4{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--accent-ink);letter-spacing:.04em}
+.certs > h4 .ico{font-size:20px}
+.cgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 22px;margin-top:12px}
+.cgroup h5{margin:0 0 6px;font-size:16px;font-weight:800}
+.cgroup li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:16px}
+.cgroup li:last-child{border-bottom:0}
+.cgroup li span{flex:none;font-size:14px;color:var(--muted);text-align:right}
+.cetc{margin-top:14px;font-size:15px;color:var(--muted)}
+.small-note{margin-top:14px;font-size:14.5px;color:var(--muted)}
+.history{margin-top:30px;border-top:2px solid var(--ink)}
+.history li{display:grid;grid-template-columns:120px 1fr 1.2fr;gap:16px;padding:16px 4px;border-bottom:1px solid var(--line);font-size:17px}
+.history .when{color:var(--muted);font-variant-numeric:tabular-nums}
+.history .what{font-weight:700}
+.history .who{color:var(--muted)}
+
+/* 진행 방식 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.step{padding:24px;border-radius:var(--radius);border:1px solid var(--line);background:#fff;position:relative}
+.step .si{width:52px;height:52px;border-radius:50%;background:var(--navy);color:var(--accent);display:grid;place-items:center}
+.step .si .ico{font-size:26px}
+.step em{display:block;font-style:normal;font-size:14px;font-weight:800;color:var(--accent-ink);margin-top:14px;letter-spacing:.06em}
+.step b{display:block;font-size:19px}
+.step span{display:block;font-size:16px;color:var(--muted);margin-top:6px}
+.promise{margin-top:24px;padding:22px 26px;border-left:4px solid var(--accent);background:#fff;border-radius:0 14px 14px 0;font-size:17px}
+
+/* 담당자용 요약 */
+.brief{margin-top:30px;border:1px solid var(--line);border-radius:22px;background:#fff;overflow:hidden;box-shadow:0 18px 40px rgba(11,27,51,.06)}
+.brief-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:18px 24px;background:var(--accent-soft);border-bottom:1px solid var(--line)}
+.brief-head b{font-size:17px}
+.brief-tools{display:flex;gap:8px;flex-wrap:wrap}
+.brief-tools .btn{padding:9px 16px;font-size:15px}
+.brief table{width:100%;border-collapse:collapse;font-size:16.5px}
+.brief th,.brief td{text-align:left;vertical-align:top;padding:15px 24px;border-bottom:1px solid var(--line)}
+.brief tr:last-child th,.brief tr:last-child td{border-bottom:0}
+.brief th{width:150px;color:var(--accent-ink);font-weight:700;white-space:nowrap}
+.copied{font-size:14px;color:var(--accent-ink);font-weight:700;min-height:1em}
+
+/* 강사 */
+.about{display:grid;grid-template-columns:240px 1fr;gap:56px;align-items:center}
+.mark{position:relative;width:100%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 40%,#13305A,var(--navy) 70%);display:grid;place-items:center;box-shadow:0 0 0 6px #fff,0 0 0 8px var(--accent),0 24px 50px rgba(11,27,51,.18);overflow:hidden}
+.mark b{position:relative;color:#fff;font-size:48px;font-weight:800;letter-spacing:.04em}
+.mark b span{color:var(--accent)}
+.about-text h2 small{display:block;font-size:17px;font-weight:600;color:var(--muted);margin-top:6px;letter-spacing:0}
+.about-list{margin-top:20px;display:grid;gap:10px}
+.about-list li{display:flex;gap:12px;align-items:flex-start;font-size:17.5px}
+.about-list .ico{font-size:24px;color:var(--accent-ink);margin-top:2px}
+.book{display:flex;gap:20px;align-items:center;margin-top:24px;padding:18px 20px;border:1px solid var(--line);border-radius:18px;background:#fff;max-width:560px}
+.book img{width:96px;height:auto;border-radius:6px;box-shadow:0 10px 22px rgba(11,27,51,.18)}
+.book b{display:block;font-size:18px}
+.book span{display:block;font-size:16px;color:var(--muted);margin-top:4px}
+
+/* FAQ */
+.faq{margin-top:30px;display:grid;gap:12px}
+.faq details{border:1px solid var(--line);border-radius:14px;background:#fff;padding:0 22px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:700;font-size:17.5px;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent-ink);font-weight:800}
+.faq details[open] summary::after{content:"−"}
+.faq p{padding:0 0 18px;color:var(--muted);font-size:16.5px}
+
+/* 문의 */
+.contact-inner{position:relative;text-align:center}
+.contact-inner .lead{margin-left:auto;margin-right:auto}
+.flow{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px 14px;margin-top:30px}
+.flow li{display:flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);font-weight:700;font-size:16.5px}
+.flow .ico{font-size:22px;color:var(--accent)}
+.flow .arrow{background:none;border:0;padding:0;color:rgba(255,255,255,.5)}
+.contact-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
+.mail-line{margin-top:20px;font-size:17px;color:rgba(255,255,255,.8)}
+.mail-line button{margin-left:6px;padding:5px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-size:14px;cursor:pointer}
+.checklist{display:inline-grid;grid-template-columns:repeat(3,auto);gap:8px 24px;margin-top:28px;text-align:left;font-size:16px;color:rgba(255,255,255,.84)}
+.checklist li::before{content:"✓ ";color:var(--accent);font-weight:800}
+footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
+
+/* 휴대폰 아래 고정 문의 */
+.sticky-cta{display:none}
+
+@media (max-width:900px){
+  .menu{display:none}
+  .trust{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .profile,.cgrid{grid-template-columns:1fr}
+  .pains,.steps{grid-template-columns:1fr 1fr}
+  .grid{grid-template-columns:1fr}
+  .course .body{grid-template-columns:1fr;padding:0 20px 24px}
+  .forms{grid-template-columns:1fr}
+  .field{grid-template-columns:repeat(3,1fr)}
+  .about{grid-template-columns:1fr;gap:32px}
+  .mark{width:170px;margin:0 auto}
+  .history li{grid-template-columns:1fr;gap:2px}
+  .checklist{grid-template-columns:1fr 1fr}
+  .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);box-shadow:0 -6px 20px rgba(11,27,51,.12);transition:transform .3s var(--ease)}
+  .sticky-cta .btn{flex:1;padding:13px 10px;font-size:16px}
+  .sticky-cta.hide{transform:translateY(110%)}
+  footer{padding-bottom:96px}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .topbar{padding:10px 16px}
+  .brand{font-size:17px}
+  .brand span{display:none}
+  .hero{padding:108px 0 60px}
+  .actions .btn{flex:1 1 100%}
+  .trust{gap:10px;margin-top:36px}
+  .trust li{padding:14px 16px}
+  .trust b{font-size:23px}
+  .trust small{font-size:14px}
+  .stats b{font-size:22px}
+  .cgroup li{flex-direction:column;gap:0}
+  .cgroup li span{text-align:left}
+  .field figcaption{font-size:14px;padding:8px 10px}
+  .section{padding:76px 0}
+  .lead{font-size:17px}
+  .pains,.steps{grid-template-columns:1fr}
+  .pain{padding:20px}
+  .pain q{font-size:17px}
+  .gtabs a{font-size:15px;padding:9px 14px}
+  .group{font-size:20px;margin-top:44px}
+  .course summary{grid-template-columns:88px 1fr;gap:14px;padding:14px}
+  .thumb{width:88px;height:88px;border-radius:12px}
+  .course .chev{display:none}
+  .course h3{font-size:18.5px}
+  .course h3 small{font-size:14px}
+  .course .one{font-size:15.5px}
+  .course .body{padding:0 16px 20px}
+  .course .body p,.course .body li{font-size:16px}
+  .field{grid-template-columns:1fr 1fr;gap:10px}
+  .brief th,.brief td{display:block;width:auto;padding:10px 16px}
+  .brief th{padding-bottom:0;border-bottom:0}
+  .brief table{font-size:16px}
+  .brief-head{padding:14px 16px}
+  .book{flex-direction:row;gap:16px}
+  .book img{width:80px}
+  .flow{flex-direction:column}
+  .flow .arrow{transform:rotate(90deg)}
+  .contact-actions .btn{flex:1 1 100%}
+  .checklist{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* 인쇄: 담당자가 PDF로 저장해 보고할 때 */
+@media print{
+  .topbar,.actions,.brief-tools,.net,.contact-actions,.mail-line button,.course-cta,#pains,.gtabs,.sticky-cta,#field,.flow{display:none!important}
+  body{font-size:12px}
+  .hero{background:none;color:var(--ink);padding:0 0 12px}
+  .hero-line,.trust small{color:var(--muted)}
+  .trust li{border-color:var(--line);background:none}
+  .hero h1{color:var(--ink)}
+  .section{padding:18px 0}
+  .section.dark{background:none;color:var(--ink)}
+  .dark .lead,.mail-line,.checklist{color:var(--ink)}
+  .js .reveal{opacity:1;transform:none}
+  .course{break-inside:avoid}
+  .course .body{display:grid!important}
+  details>*:not(summary){display:block}
+}
+</style>
+<script>if(location.search.indexOf('noanim')<0) document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- 선 아이콘 (페이지 안에 직접 넣음, 외부 유료 도구 없음) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-years" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12.5h18"/></symbol>
+  <symbol id="i-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.6 14 7 22l5-3 5 3-1.6-8"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5V21h16M9 7h7"/></symbol>
+  <symbol id="i-lead" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.6a3.5 3.5 0 0 1 0 6.8M21.5 20a6.5 6.5 0 0 0-4-6"/></symbol>
+  <symbol id="i-talk" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 20.5l1.4-5A8.5 8.5 0 1 1 21 11.5z"/><path d="M8 11.5h.01M12 11.5h.01M16 11.5h.01"/></symbol>
+  <symbol id="i-hire" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4M9 13l2 2 4-4"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><path d="M11 3l1.9 5L18 10l-5.1 2L11 17l-1.9-5L4 10l5.1-2z"/><path d="M19 14.5l.8 2.2 2.2.8-2.2.8L19 20.5l-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+  <symbol id="i-slides" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M12 16v4M8 20h8M7 12l3-3 2 2 4-4"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M7 11V6.5a1.5 1.5 0 0 1 3 0V10M10 10V4.5a1.5 1.5 0 0 1 3 0V10M13 10V5.5a1.5 1.5 0 0 1 3 0V12M16 9.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7h-.5a6 6 0 0 1-5-2.7L4 14.5a1.5 1.5 0 0 1 2.4-1.8L7 13.5"/></symbol>
+  <symbol id="i-form" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 14h8M8 18h5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M12 4C7 4 3 7.1 3 11c0 2.5 1.7 4.7 4.2 5.9L6.5 20l3.6-2.2c.6.1 1.2.2 1.9.2 5 0 9-3.1 9-7s-4-7-9-7z"/></symbol>
+  <symbol id="i-run" viewBox="0 0 24 24"><path d="M4 19V5M4 5h11l-2 3.5L15 12H4"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top">리오의 조직연구소<span>리오 코치</span></a>
+  <nav class="menu" aria-label="주요 메뉴">
+    <a href="#courses">과정</a>
+    <a href="#field">현장</a>
+    <a href="#process">진행 방식</a>
+    <a href="#summary">한눈 요약</a>
+    <a href="#about">강사</a>
+    <a href="#faq">자주 묻는 질문</a>
+  </nav>
+  <a class="btn btn-accent top-cta" href="#contact">교육 문의</a>
+</header>
+
+<main id="top">
+
+  <!-- 첫 화면 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <canvas class="net" data-net aria-hidden="true"></canvas>
+    <div class="wrap hero-inner">
+      <p class="eyebrow reveal">기업 · 기관 교육 의뢰 안내</p>
+      <h1 id="heroTitle" class="reveal" style="--d:.08s">사람의 성장이<br><em>조직의 성장</em>이 되도록</h1>
+      <p class="hero-line reveal" style="--d:.16s">리더십·소통·채용·AI 활용.<br>교육 다음 날, 일터가 달라지는 교육을 설계합니다.</p>
+      <div class="actions reveal" style="--d:.22s">
+        <a class="btn btn-accent btn-lg" href="#form" data-form><svg class="ico"><use href="#i-form"/></svg>교육 문의서 작성</a>
+        <a class="btn btn-line btn-lg" href="#courses">과정 둘러보기</a>
+      </div>
+      <ul class="trust">
+        <li class="reveal" style="--d:.05s"><svg class="ico"><use href="#i-years"/></svg><b>15년 차</b><small>기업 HR·교육 현장</small></li>
+        <li class="reveal" style="--d:.1s"><svg class="ico"><use href="#i-run"/></svg><b>10,000<span>시간+</span></b><small>누적 강의</small></li>
+        <li class="reveal" style="--d:.15s"><svg class="ico"><use href="#i-lead"/></svg><b>10,000<span>명+</span></b><small>누적 수료생</small></li>
+        <li class="reveal" style="--d:.2s"><svg class="ico"><use href="#i-badge"/></svg><b>20<span>여 개</span></b><small>자격 (KAC 인증코치 등)</small></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 고민 -->
+  <section class="section alt" id="pains" aria-labelledby="painTitle">
+    <div class="wrap">
+      <p class="kicker reveal">PROBLEM</p>
+      <h2 id="painTitle" class="reveal" style="--d:.06s">이런 고민에서 시작합니다</h2>
+      <p class="lead reveal" style="--d:.12s">고민을 누르면 맞는 과정으로 이동합니다.</p>
+      <div class="pains">
+        <a class="pain reveal" href="#c1"><span class="pi"><svg class="ico"><use href="#i-lead"/></svg></span><q>실무를 잘하던 팀장이 관리자 역할로 바뀌지 못하고 일을 혼자 떠안아요</q><span>신임 팀장 리더십 →</span></a>
+        <a class="pain reveal" style="--d:.08s" href="#c2"><span class="pi"><svg class="ico"><use href="#i-heart"/></svg></span><q>현장 직원들이 지쳐 있는데, 리더가 무엇을 해 줘야 할지 모르겠어요</q><span>스트레스 관리 →</span></a>
+        <a class="pain reveal" style="--d:.16s" href="#c3"><span class="pi"><svg class="ico"><use href="#i-hand"/></svg></span><q>기본 예절부터 단톡방 말투까지, 서로 불편한 일이 생겨요</q><span>비즈니스 에티켓 →</span></a>
+        <a class="pain reveal" style="--d:.24s" href="#c4"><span class="pi"><svg class="ico"><use href="#i-slides"/></svg></span><q>보고와 발표가 길고, 핵심이 잘 전달되지 않아요</q><span>AI 활용 프레젠테이션 →</span></a>
+        <a class="pain reveal" style="--d:.32s" href="#c5"><span class="pi"><svg class="ico"><use href="#i-mic"/></svg></span><q>내용은 좋은데 목소리와 말투 때문에 설득력이 떨어져요</q><span>보이스·스피치 →</span></a>
+        <a class="pain reveal" style="--d:.40s" href="#c6"><span class="pi"><svg class="ico"><use href="#i-hire"/></svg></span><q>면접관마다 묻는 것과 기준이 달라 채용 결과가 흔들려요</q><span>면접관 교육 →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 과정 -->
+  <section class="section" id="courses" aria-labelledby="courseTitle">
+    <div class="wrap">
+      <p class="kicker reveal">COURSES</p>
+      <h2 id="courseTitle" class="reveal" style="--d:.06s">교육 과정 10가지</h2>
+      <p class="lead reveal" style="--d:.12s">모든 과정은 사전 협의로 조직 상황에 맞춰 시간과 내용을 조정합니다. 카드를 누르면 자세히 보입니다.</p>
+      <nav class="gtabs reveal" style="--d:.16s" aria-label="과정 묶음">
+        <a href="#g1"><svg class="ico"><use href="#i-lead"/></svg>리더십·조직문화</a>
+        <a href="#g2"><svg class="ico"><use href="#i-talk"/></svg>소통·스피치·매너</a>
+        <a href="#g3"><svg class="ico"><use href="#i-hire"/></svg>채용·면접</a>
+        <a href="#g4"><svg class="ico"><use href="#i-ai"/></svg>AI 활용</a>
+      </nav>
+
+      <h3 class="group reveal" id="g1"><span class="gi"><svg class="ico"><use href="#i-lead"/></svg></span>리더십 · 조직문화</h3>
+      <div class="grid">
+
+      <details class="course reveal" id="c1">
+        <summary><img class="thumb" src="img/course-01.jpg" alt="" width="480" height="480" loading="lazy"><div><span class="no">01 · 대표 과정</span><h3>신임 팀장 첫 90일 리더십 과정<small>(가칭)</small></h3><p class="one">실무를 잘하던 사람이 팀을 이끄는 리더로 자리 잡는 첫 90일을 함께 설계합니다.</p><div class="tags"><i>신임 리더</i><i>2시간~90일</i><i>10~25명 권장</i></div></div><span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="body">
+          <div><h4>대상</h4><p>처음 관리자가 된 지 1년 이내인 팀장·파트장·점장 (권장 10~25명)</p></div>
+          <div><h4>다루는 내용</h4><ul><li>리더 역할 전환</li><li>나·사람·일의 관리</li><li>구성원이 보는 나</li><li>성장을 돕는 코칭 대화</li><li>팀 운영의 기본</li><li>첫 90일 실행 계획</li></ul></div>
+          <div><h4>기대하는 변화</h4><ul><li>리더로서 자기 역할을 스스로 정의</li><li>질문 중심의 1:1 면담을 직접 해 봄</li><li>팀 목표 공유·1:1 면담·팀 운영 규칙이 첫 90일 안에 자리 잡도록 지원</li></ul></div>
+          <div class="forms">
+            <div class="form-card"><b>특강 · 2시간</b><span>역할 전환과 첫 90일 계획. 짧은 시간에 방향을 잡고 싶을 때</span></div>
+            <div class="form-card"><b>워크숍 · 1일(7시간)</b><span>전체 내용을 실습과 함께. 승진자 교육을 한 번에 제대로 하고 싶을 때</span></div>
+            <div class="form-card"><b>90일 프로그램</b><span>사전 진단 → 워크숍 → 30·60일 그룹 코칭 → 90일 사후 점검</span></div>
+          </div>
+          <div class="course-cta"><a class="btn btn-accent" href="#form" data-form data-topic="신임 팀장 리더십">이 과정 문의</a></div>
+        </div>
+      </details>
+
+      <details class="course reveal" id="c2">
+        <summary><img class="thumb" src="img/course-02.jpg" alt="" width="480" height="480" loading="lazy"><div><span class="no">02</span><h3>리더를 위한 스트레스 관리</h3><p class="one">현장 직원의 스트레스를 이해하고, 리더가 짧은 시간 안에 풀어 줄 수 있는 방법을 익힙니다.</p><div class="tags"><i>리더·현장 직원</i><i>특강</i></div></div><span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="body">
+          <div><h4>대상</h4><p>현장 직원을 이끄는 리더, 현장 직원</p></div>
+          <div><h4>다루는 내용</h4><ul><li>현장 직원이 겪는 스트레스 이해</li><li>리더가 10분 안에 해 볼 수 있는 스트레스 풀기 (적고, 찢고, 버리기)</li><li>도울 때 주의할 점</li><li>감사 표현으로 마무리하기</li></ul></div>
+          <div><h4>가져가는 것</h4><ul><li>팀 회의나 조회 때 바로 쓰는 짧은 활동</li><li>구성원에게 건넬 감사 표현</li></ul></div>
+          <div class="course-cta"><a class="btn btn-accent" href="#form" data-form data-topic="스트레스 관리">이 과정 문의</a></div>
+        </div>
+      </details>
+
+      <details class="course reveal" id="c8">
+        <summary><img class="thumb" src="img/course-03.jpg" alt="" width="480" height="480" loading="lazy"><div><span class="no">03</span><h3>팀빌딩·조직 내 소통 워크숍</h3><p class="one">조직활성화 워크숍과 회의체·타운홀 재편을 운영해 온 경험으로, 팀이 서로를 알고 막힘 없이 말하는 방식을 함께 만듭니다.</p><div class="tags"><i>팀·부서 단위</i><i>반일·1일</i><i>활동 중심</i></div></div><span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="body">
+          <div><h4>대상</h4><p>새로 꾸려진 팀, 개편 뒤의 조직, 리더와 구성원이 함께 (부서장과 사전 설계)</p></div>
+          <div><h4>다루는 내용</h4><ul><li>서로 알기: 강점 진단과 일하는 방식 나누기</li><li>팀의 목적과 운영 약속(그라운드 룰) 정하기</li><li>심리적 안전감: 말할 수 있는 팀</li><li>회의·보고와 부서 간 협업의 소통 규칙</li><li>실천 과제와 점검 방법 정하기</li></ul></div>
+          <div><h4>가져가는 것</h4><ul><li>팀 약속과 소통 규칙 한 장</li><li>다음 한 달 실천 과제</li></ul></div>
+          <div class="course-cta"><a class="btn btn-accent" href="#form" data-form data-topic="팀빌딩·조직 내 소통">이 과정 문의</a></div>
+        </div>
+      </details>
+      </div>
+
+      <h3 class="group reveal" id="g2"><span class="gi"><svg class="ico"><use href="#i-talk"/></svg></span>소통 · 스피치 · 매너</h3>
+      <div class="grid">
+
+      <details class="course reveal" id="c3">
+        <summary><img class="thumb" src="img/course-04.jpg" alt="" width="480" height="480" loading="lazy"><div><span class="no">04</span><h3>비즈니스 에티켓과 존중의 선</h3><p class="one">기본 예절을 넘어 "나는 어떻게 보이나"를 돌아보고, 메신저 괴롭힘·성희롱 예방까지 함께 다룹니다.</p><div class="tags"><i>전 직원</i><i>90분~2시간</i><i>강의 50 : 참여 50</i></div></div><span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="body">
+          <div><h4>대상</h4><p>전 직원 (사원~관리자, 직급을 섞어 조별 진행)</p></div>
+          <div><h4>다루는 내용</h4><ul><li>왜 에티켓이 일의 기본인가</li><li>기초 규칙은 퀴즈로 빠르게</li><li>단톡방·메신저 괴롭힘 예방 ("이 메시지, 괜찮을까?")</li><li>직장 내 성희롱 예방</li></ul></div>
+          <div><h4>가져가는 것</h4><ul><li>방관자에서 조력자로, 신고 절차 이해</li><li>나의 말투·메시지 점검</li></ul></div>
+          <div class="course-cta"><a class="btn btn-accent" href="#form" data-form data-topic="비즈니스 에티켓">이 과정 문의</a></div>
+        </div>
+      </details>
+
+      <details class="course reveal" id="c5">
+        <summary><img class="thumb" src="img/course-05.jpg" alt="" width="480" height="480" loading="lazy"><div><span class="no">05</span><h3>보이스·스피치</h3><p class="one">호흡·발성·속도와 말의 구조를 다듬어, 같은 내용도 더 또렷하고 믿음직하게 전달합니다.</p><div class="tags"><i>리더·전 직원</i><i>2시간·반일</i><i>실습 중심</i></div></div><span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="body">
+          <div><h4>대상</h4><p>발표·보고·고객 응대가 많은 직원, 회의를 이끄는 리더</p></div>
+          <div><h4>다루는 내용</h4><ul><li>호흡과 발성의 기본</li><li>또렷한 발음, 말의 속도와 쉼</li><li>결론부터 말하는 말의 구조</li><li>목소리 톤·표정·제스처</li><li>실전 말하기와 피드백</li></ul></div>
+          <div><h4>가져가는 것</h4><ul><li>나의 목소리·말버릇 점검표</li><li>매일 5분 발성 연습법</li></ul></div>
+          <div class="course-cta"><a class="btn btn-accent" href="#form" data-form data-topic="보이스·스피치">이 과정 문의</a></div>
+        </div>
+      </details>
+      </div>
+
+      <h3 class="group reveal" id="g3"><span class="gi"><svg class="ico"><use href="#i-hire"/></svg></span>채용 · 면접</h3>
+      <div class="grid">
+
+      <details class="course reveal" id="c6">
+        <summary><img class="thumb" src="img/course-06.jpg" alt="" width="480" height="480" loading="lazy"><div><span class="no">06</span><h3>면접관 교육<small>구조화 면접 · 평가 기준 · 질문 설계</small></h3><p class="one">채용 면접과 수습 평가 체계를 운영해 온 HR 경험을 바탕으로, 면접관이 같은 기준으로 묻고 평가하도록 돕습니다.</p><div class="tags"><i>면접관·인사 담당자</i><i>2시간·반일</i></div></div><span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="body">
+          <div><h4>대상</h4><p>면접에 참여하는 리더·실무 면접관, 인사·채용 담당자</p></div>
+          <div><h4>다루는 내용</h4><ul><li>구조화 면접: 같은 질문, 같은 기준</li><li>직무에서 평가 기준 뽑기</li><li>경험·상황 질문과 꼬리 질문 설계</li><li>평가표 작성과 면접관 간 점수 맞추기</li><li>면접에서 하면 안 되는 질문(채용절차법·차별 예방)</li></ul></div>
+          <div><h4>가져가는 것</h4><ul><li>우리 직무 면접 질문 세트 초안</li><li>평가표 양식</li></ul></div>
+          <div class="course-cta"><a class="btn btn-accent" href="#form" data-form data-topic="면접관 교육">이 과정 문의</a></div>
+        </div>
+      </details>
+
+      <details class="course reveal" id="c7">
+        <summary><img class="thumb" src="img/course-07.jpg" alt="" width="480" height="480" loading="lazy"><div><span class="no">07</span><h3>면접자 교육<small>취업 준비생 · 이직자 면접 대비</small></h3><p class="one">면접관 자리에서 보는 기준을 알고, 내 경험을 그 기준에 맞춰 말하도록 준비합니다.</p><div class="tags"><i>취업·이직 준비자</i><i>2시간·반일</i><i>모의 면접</i></div></div><span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="body">
+          <div><h4>대상</h4><p>취업 준비생(대학·기관 취업 프로그램), 이직·전직 준비자</p></div>
+          <div><h4>다루는 내용</h4><ul><li>면접관은 무엇을 보나</li><li>내 경험 정리: 상황 → 행동 → 결과</li><li>자주 나오는 질문과 답의 구조</li><li>말투·자세·첫인상</li><li>모의 면접과 피드백</li></ul></div>
+          <div><h4>가져가는 것</h4><ul><li>나의 핵심 경험 3가지 정리표</li><li>모의 면접 피드백</li></ul></div>
+          <div class="course-cta"><a class="btn btn-accent" href="#form" data-form data-topic="면접자 교육">이 과정 문의</a></div>
+        </div>
+      </details>
+      </div>
+
+      <h3 class="group reveal" id="g4"><span class="gi"><svg class="ico"><use href="#i-ai"/></svg></span>AI 활용 <small style="font-size:15px;font-weight:600;color:var(--muted)">비개발자 기초</small></h3>
+      <div class="grid">
+
+      <details class="course reveal" id="c10">
+        <summary><img class="thumb" src="img/course-08.jpg" alt="" width="480" height="480" loading="lazy"><div><span class="no">08</span><h3>AI 기초 교육<small>비개발자 직원·리더</small></h3><p class="one">사내 AI 업무 교육을 기획·운영하고 업무 도구를 AI로 직접 만들어 온 경험으로, 처음 쓰는 사람도 내일 업무에 AI를 쓰게 돕습니다.</p><div class="tags"><i>비개발자 직원·리더</i><i>2시간·반일</i><i>기초·실습</i></div></div><span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="body">
+          <p class="note-lv">개발자용 고급 과정이 아닙니다. 코딩 없이 업무에 바로 쓰는 기초 활용 과정입니다.</p>
+          <div><h4>대상</h4><p>AI를 아직 업무에 잘 쓰지 못하는 직원과 리더 (개발 지식 필요 없음)</p></div>
+          <div><h4>다루는 내용</h4><ul><li>생성형 AI가 잘하는 일과 못하는 일</li><li>업무 요청 문장 쓰기</li><li>문서·자료 초안 만들기</li><li>보안·개인정보 주의할 점</li><li>업무에 쓴 사례 나누기</li></ul></div>
+          <div><h4>가져가는 것</h4><ul><li>내 업무용 요청 문장 모음</li><li>바로 해 볼 업무 한 가지</li></ul></div>
+          <div class="course-cta"><a class="btn btn-accent" href="#form" data-form data-topic="AI 기초">이 과정 문의</a></div>
+        </div>
+      </details>
+
+      <details class="course reveal" id="c11">
+        <summary><img class="thumb" src="img/course-09.jpg" alt="" width="480" height="480" loading="lazy"><div><span class="no">09</span><h3>Claude 기초 교육<small>비개발자 직원·리더</small></h3><p class="one">전 부서에 Claude를 도입하며 쌓은 경험으로, Claude로 문서를 만들고 간단한 업무 도구까지 만들어 보는 기초 과정입니다.</p><div class="tags"><i>비개발자 직원·리더</i><i>반일</i><i>기초·실습</i></div></div><span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="body">
+          <p class="note-lv">개발자용 고급 과정이 아닙니다. 코딩 없이 업무에 바로 쓰는 기초 활용 과정입니다.</p>
+          <div><h4>대상</h4><p>Claude를 처음 쓰거나 도입을 앞둔 조직의 직원과 리더</p></div>
+          <div><h4>다루는 내용</h4><ul><li>Claude 시작하기와 기본 사용법</li><li>업무 요청 문장과 자료 넣기</li><li>문서·보고서·표 만들기</li><li>간단한 업무 도구 만들기 경험 공유</li><li>팀에서 함께 쓰는 규칙</li></ul></div>
+          <div><h4>가져가는 것</h4><ul><li>업무별 사용 예시 모음</li><li>내가 만든 첫 결과물</li></ul></div>
+          <div class="course-cta"><a class="btn btn-accent" href="#form" data-form data-topic="Claude 기초">이 과정 문의</a></div>
+        </div>
+      </details>
+
+      <details class="course reveal" id="c4">
+        <summary><img class="thumb" src="img/course-10.jpg" alt="" width="480" height="480" loading="lazy"><div><span class="no">10</span><h3>AI 활용 프레젠테이션</h3><p class="one">저서 《AI-Powered 프레젠테이션》을 바탕으로 스토리 구성, AI로 만드는 자료, 전달까지 실습합니다.</p><div class="tags"><i>보고·발표가 많은 직원</i><i>2시간·반일</i></div></div><span class="chev" aria-hidden="true">▾</span></summary>
+        <div class="body">
+          <div><h4>대상</h4><p>보고·발표가 많은 직원, 기획·영업 담당</p></div>
+          <div><h4>다루는 내용</h4><ul><li>한 줄로 말하는 스토리텔링</li><li>AI로 발표 자료 초안 만들기</li><li>스피치와 제스처</li><li>실전 발표와 피드백</li></ul></div>
+          <div><h4>가져가는 것</h4><ul><li>본인 발표 자료 초안</li><li>AI에게 일을 맡기는 문장 모음</li></ul></div>
+          <div class="course-cta"><a class="btn btn-accent" href="#form" data-form data-topic="AI 프레젠테이션">이 과정 문의</a></div>
+        </div>
+      </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 현장 -->
+  <section class="section alt" id="field" aria-labelledby="fieldTitle">
+    <div class="wrap">
+      <p class="kicker reveal">FIELD</p>
+      <h2 id="fieldTitle" class="reveal" style="--d:.06s">교육 현장</h2>
+      <p class="lead reveal" style="--d:.12s">설명은 필요한 만큼만, 대부분의 시간은 참가자가 직접 말하고 써 보는 데 씁니다.</p>
+      <div class="field">
+        <figure class="reveal"><img src="img/field-1.jpg" alt="리더십·조직문화 교육 현장" width="480" height="360" loading="lazy"><figcaption>리더십·조직문화</figcaption></figure>
+        <figure class="reveal" style="--d:.05s"><img src="img/field-2.jpg" alt="비즈니스 에티켓 교육 현장" width="480" height="360" loading="lazy"><figcaption>비즈니스 에티켓</figcaption></figure>
+        <figure class="reveal" style="--d:.1s"><img src="img/field-3.jpg" alt="비즈니스 에티켓 교육 현장" width="480" height="360" loading="lazy"><figcaption>비즈니스 에티켓</figcaption></figure>
+        <figure class="reveal" style="--d:.15s"><img src="img/field-4.jpg" alt="스트레스 관리 교육 현장" width="480" height="360" loading="lazy"><figcaption>스트레스 관리</figcaption></figure>
+        <figure class="reveal" style="--d:.2s"><img src="img/field-5.jpg" alt="스트레스 관리 교육 실습" width="480" height="360" loading="lazy"><figcaption>스트레스 관리 실습</figcaption></figure>
+        <figure class="reveal" style="--d:.25s"><img src="img/field-6.jpg" alt="스트레스 관리 교육 현장" width="480" height="360" loading="lazy"><figcaption>스트레스 관리</figcaption></figure>
+      </div>
+      <p class="small-note reveal">실제 교육 현장 사진입니다. 참가자를 알아볼 수 없도록 작게 싣고, 기관명은 동의를 받은 경우에만 밝힙니다.</p>
+      <ul class="history reveal" style="--d:.12s" aria-label="최근 강의">
+        <li><span class="when">2026 봄</span><span class="what">스트레스 관리</span><span class="who">공동주택 관리 직원 (재능기부)</span></li>
+        <li><span class="when">2026 봄</span><span class="what">신입 교육</span><span class="who">콘텐츠 산업 분야 협회의 인력 양성 과정</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 진행 방식 -->
+  <section class="section" id="process" aria-labelledby="procTitle">
+    <div class="wrap">
+      <p class="kicker reveal">PROCESS</p>
+      <h2 id="procTitle" class="reveal" style="--d:.06s">문의부터 결과 보고까지</h2>
+      <p class="lead reveal" style="--d:.12s">준비된 강의를 권하기보다, 조직의 실제 고민을 듣는 것부터 시작합니다.</p>
+      <div class="steps">
+        <div class="step reveal"><span class="si"><svg class="ico"><use href="#i-form"/></svg></span><em>01</em><b>문의</b><span>문의서에 회사·대상·인원·희망 시기를 남겨 주세요</span></div>
+        <div class="step reveal" style="--d:.08s"><span class="si"><svg class="ico"><use href="#i-talk"/></svg></span><em>02</em><b>사전 협의</b><span>대상자와 조직 상황을 듣고 형태와 견적을 제안합니다</span></div>
+        <div class="step reveal" style="--d:.16s"><span class="si"><svg class="ico"><use href="#i-run"/></svg></span><em>03</em><b>교육 진행</b><span>설명은 필요한 만큼만, 대부분을 실습과 적용에 씁니다</span></div>
+        <div class="step reveal" style="--d:.24s"><span class="si"><svg class="ico"><use href="#i-target"/></svg></span><em>04</em><b>현업 적용</b><span>'내일부터 바꿀 한 가지'를 정하고, 형태에 따라 실천 점검·결과 보고</span></div>
+      </div>
+      <p class="promise reveal">교육 한 번으로 조직이 바뀐다고 말씀드리지 않습니다. 현장에서 실천이 이어지도록 필요한 장치를 함께 설계합니다.</p>
+    </div>
+  </section>
+
+  <!-- 담당자용 한눈 요약 -->
+  <section class="section alt" id="summary" aria-labelledby="sumTitle">
+    <div class="wrap">
+      <p class="kicker reveal">FOR HR MANAGERS</p>
+      <h2 id="sumTitle" class="reveal" style="--d:.06s">담당자님께 전달용 한눈 요약</h2>
+      <p class="lead reveal" style="--d:.12s">내부 보고에 필요한 내용을 한 표에 모았습니다. 복사하거나 PDF로 저장해 그대로 쓰세요.</p>
+      <div class="brief reveal" style="--d:.16s">
+        <div class="brief-head">
+          <b>리오의 조직연구소 교육 개요</b>
+          <div class="brief-tools">
+            <button class="btn btn-dark" type="button" id="copyBrief">요약 복사</button>
+            <button class="btn btn-dark" type="button" onclick="window.print()">PDF로 저장·인쇄</button>
+            <span class="copied" id="copyMsg" aria-live="polite"></span>
+          </div>
+        </div>
+        <table id="briefTable">
+          <tr><th>교육 기관</th><td>리오의 조직연구소 (강사: 리오 코치, 기업 HR·교육 현장 15년 차, 누적 강의 10,000시간+·수료생 10,000명+, KAC 인증코치 등 자격 20여 개)</td></tr>
+          <tr><th>과정</th><td>[리더십·조직문화] ① 신임 팀장 첫 90일 리더십(가칭) ② 리더를 위한 스트레스 관리 ③ 팀빌딩·조직 내 소통 워크숍 [소통·스피치·매너] ④ 비즈니스 에티켓과 존중의 선 ⑤ 보이스·스피치 [채용·면접] ⑥ 면접관 교육 ⑦ 면접자 교육 [AI 활용 · 비개발자 기초] ⑧ AI 기초 ⑨ Claude 기초 ⑩ AI 활용 프레젠테이션</td></tr>
+          <tr><th>대상</th><td>신임·중간 관리자(팀장·파트장·점장), 팀·부서 단위, 전 직원, 보고·발표가 많은 직원, AI를 처음 쓰는 비개발자, 면접관·인사 담당자, 취업·이직 준비자</td></tr>
+          <tr><th>시간·형태</th><td>90분~2시간 특강, 반일·1일 워크숍, 리더십 과정은 90일 프로그램(사전 진단·워크숍·그룹 코칭·사후 점검)까지 선택</td></tr>
+          <tr><th>진행 방식</th><td>사전 협의로 조직 상황을 듣고 내용 조정 → 설명은 필요한 만큼, 대부분 실습 → 참가자별 '내일부터 바꿀 한 가지' → 형태에 따라 실천 점검·결과 보고</td></tr>
+          <tr><th>비용</th><td>규모·인원·시간·형태에 따라 상담 후 견적</td></tr>
+          <tr><th>문의</th><td>교육 문의서(구글폼), 카카오톡 채널 또는 메일 lyocoach.lab@gmail.com</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 강사 -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about">
+      <div class="mark reveal" aria-hidden="true"><canvas class="net" data-net></canvas><b>LY<span>O</span></b></div>
+      <div class="about-text">
+        <p class="kicker reveal">INSTRUCTOR</p>
+        <h2 id="aboutTitle" class="reveal" style="--d:.06s">리오 코치<small>리오의 조직연구소</small></h2>
+        <ul class="about-list">
+          <li class="reveal" style="--d:.1s"><svg class="ico"><use href="#i-target"/></svg>집중 분야: 리더십·조직문화, 소통·스피치, 채용·면접, AI 활용</li>
+          <li class="reveal" style="--d:.14s"><svg class="ico"><use href="#i-hand"/></svg>원칙: 현장에서 바로 쓸 수 있는 내용만 담습니다</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap">
+      <ul class="stats reveal">
+        <li><b>15<span>년 차</span></b><small>기업 HR·교육 현장</small></li>
+        <li><b>10,000<span>시간+</span></b><small>누적 강의</small></li>
+        <li><b>10,000<span>명+</span></b><small>누적 수료생</small></li>
+        <li><b>20<span>여 개</span></b><small>자격</small></li>
+      </ul>
+      <div class="profile">
+        <div class="pcard reveal">
+          <h4><svg class="ico"><use href="#i-years"/></svg>학력 · 학위논문</h4>
+          <p>한양대학교 상담심리대학원<small>HRD(조직심리&amp;인재개발) 석사 과정 · 2027.02 졸업 예정</small></p>
+          <p class="thesis">학위논문 「코칭리더십이 직무열의에 미치는 영향: 자기효능감의 매개효과와 조직지원인식의 조절효과」</p>
+        </div>
+        <div class="pcard reveal" style="--d:.06s">
+          <h4><svg class="ico"><use href="#i-book"/></svg>저서</h4>
+          <div class="book" style="margin-top:0;border:0;padding:0"><img src="img/book.jpg" alt="책 《AI-Powered 프레젠테이션》 표지" width="458" height="650" loading="lazy"><div><b>《AI-Powered 프레젠테이션》</b><span>AI·스토리텔링·자료·스피치·제스처를 다룬 실전 발표 지침서</span></div></div>
+        </div>
+      </div>
+      <div class="certs reveal" id="certs" style="scroll-margin-top:70px">
+        <h4><svg class="ico"><use href="#i-badge"/></svg>교육 관련 자격</h4>
+        <div class="cgrid">
+          <div class="cgroup"><h5>코칭 · 퍼실리테이션</h5><ul>
+            <li>KAC 인증코치 (Korea Associate Coach)<span>한국코치협회 · 2025</span></li>
+            <li>전문코치 2급<span>서울평생교육연합 · 2025</span></li>
+            <li>퍼실리테이터 1급<span>한국자격검정평가진흥원 · 2024</span></li>
+            <li>퍼실리테이터 2급<span>서울평생교육연합 · 2025</span></li>
+          </ul></div>
+          <div class="cgroup"><h5>HRD · 리더십</h5><ul>
+            <li>HRD전문가 1급<span>한국자격검정평가진흥원 · 2024</span></li>
+            <li>리더십지도사 1급<span>한국자격검정평가진흥원 · 2024</span></li>
+            <li>CS강사 2급<span>2012</span></li>
+            <li>TCI 심리평가 (구매자격)<span>2026</span></li>
+          </ul></div>
+          <div class="cgroup"><h5>AI</h5><ul>
+            <li>생성형 AI 프롬프트 전문가<span>피에스앤마케팅 주식회사 · 2025</span></li>
+          </ul></div>
+          <div class="cgroup"><h5>안전교육</h5><ul>
+            <li>산업안전기사 (국가기술자격)<span>한국산업인력공단 · 2025</span></li>
+            <li>안전관리사 1급<span>한국직업능률평생교육원 · 2024</span></li>
+            <li>안전교육지도사 1급<span>한국직업능률평생교육원 · 2024</span></li>
+            <li>도로교통안전관리자 (국가자격)<span>한국교통안전공단 · 2023</span></li>
+          </ul></div>
+        </div>
+        <p class="cetc">그 밖에 운전·건설기계 등 현장 자격 다수</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <p class="kicker reveal">FAQ</p>
+      <h2 id="faqTitle" class="reveal" style="--d:.06s">자주 묻는 질문</h2>
+      <div class="faq reveal" style="--d:.1s">
+        <details><summary>비용은 어떻게 정해지나요?</summary><p>고정 가격은 없습니다. 규모, 인원, 시간, 형태에 따라 상담 후 견적으로 안내드립니다. 문의서에 예산 범위를 적어 주시면 그 안에서 가능한 형태를 먼저 제안드립니다.</p></details>
+        <details><summary>우리 회사 상황에 맞게 바꿀 수 있나요?</summary><p>네. 모든 과정은 사전 협의로 대상자와 조직 상황을 먼저 듣고 시간과 내용을 조정합니다.</p></details>
+        <details><summary>문의할 때 무엇을 적으면 되나요?</summary><p>회사(기관)명, 교육 대상(직급·인원), 희망 시기, 지금의 고민을 적어 주시면 상황에 맞는 형태를 먼저 제안드립니다.</p></details>
+        <details><summary>상사에게 보고할 자료가 필요해요.</summary><p>이 페이지의 '한눈 요약' 표를 복사하거나 PDF로 저장해 쓰실 수 있습니다. 상세 소개서가 필요하시면 문의 때 함께 요청해 주세요.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 문의 -->
+  <section class="section dark" id="contact" aria-labelledby="contactTitle">
+    <canvas class="net" data-net aria-hidden="true"></canvas>
+    <div class="wrap contact-inner">
+      <p class="kicker reveal">CONTACT</p>
+      <h2 id="contactTitle" class="reveal" style="--d:.06s">우리 조직에 맞는 교육이 필요하신가요?</h2>
+      <p class="lead reveal" style="--d:.12s">문의서는 3분이면 작성할 수 있습니다. 내용을 확인한 뒤 메일로 회신드립니다. 간단한 질문은 카카오톡 채널로도 받습니다.</p>
+      <ol class="flow reveal" style="--d:.16s" aria-label="문의 뒤 진행 순서">
+        <li><svg class="ico"><use href="#i-form"/></svg>문의서 3분</li>
+        <li class="arrow" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></li>
+        <li><svg class="ico"><use href="#i-mail"/></svg>메일 회신</li>
+        <li class="arrow" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></li>
+        <li><svg class="ico"><use href="#i-target"/></svg>조직 맞춤 제안</li>
+      </ol>
+      <div class="contact-actions reveal" style="--d:.2s">
+        <a class="btn btn-accent btn-lg" href="#form" data-form id="formBtn"><svg class="ico"><use href="#i-form"/></svg>교육 문의서 작성 (구글폼)</a>
+        <a class="btn btn-line btn-lg" id="mailBtn" href="mailto:lyocoach.lab@gmail.com"><svg class="ico"><use href="#i-mail"/></svg>메일로 문의</a>
+        <a class="btn btn-line btn-lg" id="kakaoBtn" href="http://pf.kakao.com/_xeyVeX" target="_blank" rel="noopener"><svg class="ico"><use href="#i-chat"/></svg>카카오톡 상담</a>
+      </div>
+      <p class="mail-line reveal" style="--d:.24s">lyocoach.lab@gmail.com<button type="button" id="copyMail">주소 복사</button></p>
+      <ul class="checklist reveal" style="--d:.28s" aria-label="문의 때 알려 주시면 좋은 내용">
+        <li>회사(기관)명</li><li>교육 대상·인원</li><li>희망 시기</li><li>관심 과정·주제</li><li>지금의 고민</li><li>예산 범위(선택)</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>© 리오의 조직연구소 · 리오 코치</footer>
+
+<!-- 휴대폰 아래 고정 문의 버튼 -->
+<div class="sticky-cta" id="stickyCta">
+  <a class="btn btn-accent" href="#form" data-form><svg class="ico"><use href="#i-form"/></svg>교육 문의</a>
+  <a class="btn btn-kakao" href="http://pf.kakao.com/_xeyVeX" target="_blank" rel="noopener"><svg class="ico"><use href="#i-chat"/></svg>카카오톡 상담</a>
+</div>
+
+<script>
+(function(){
+  var FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSdvYSRCp2aBzUOu_AfmRI6-U54Z3FKzmgwuolj-D0_yPR6l5g/viewform'; /* 구글폼 주소 (여기만 바꾸면 모든 문의서 버튼에 적용) */
+  var MAIL = 'lyocoach.lab@gmail.com';
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 문의서 버튼 */
+  document.querySelectorAll('[data-form]').forEach(function(a){
+    a.href = FORM_URL;
+    if (FORM_URL.indexOf('http') === 0) { a.target = '_blank'; a.rel = 'noopener'; }
+  });
+
+  /* 메일 버튼: 제목·본문 틀 */
+  var body = ['회사(기관)명: ','담당자 성함·연락처: ','교육 대상(직급)·인원: ','희망 시기: ','관심 과정·주제: ','지금의 고민: ','예산 범위(선택): '].join('\n');
+  document.getElementById('mailBtn').href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent('[교육 문의] 회사명 / 과정명') + '&body=' + encodeURIComponent(body);
+
+  function copy(text, done){
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var t=document.createElement('textarea'); t.value=text; t.style.position='fixed'; t.style.opacity='0'; document.body.appendChild(t); t.select(); try{document.execCommand('copy'); done();}catch(e){} document.body.removeChild(t); }
+  }
+  document.getElementById('copyMail').addEventListener('click', function(){ var b=this; copy(MAIL, function(){ b.textContent='복사됨'; setTimeout(function(){ b.textContent='주소 복사'; },1600); }); });
+  document.getElementById('copyBrief').addEventListener('click', function(){
+    var rows = Array.prototype.map.call(document.querySelectorAll('#briefTable tr'), function(tr){ return '■ ' + tr.cells[0].textContent + ': ' + tr.cells[1].textContent; });
+    var text = '[리오의 조직연구소 교육 개요]\n' + rows.join('\n') + '\n자세히 보기: ' + location.href.split('#')[0];
+    copy(text, function(){ var m=document.getElementById('copyMsg'); m.textContent='복사했습니다'; setTimeout(function(){ m.textContent=''; },1800); });
+  });
+
+  /* 고민 카드 → 해당 과정 펼치기 */
+  document.querySelectorAll('.pain').forEach(function(a){ a.addEventListener('click', function(){ var d=document.querySelector(a.getAttribute('href')); if(d) d.open=true; }); });
+  /* 주소 끝이 #c1 같은 과정이면 그 과정을 펼쳐서 보여 줌 (블로그 글에서 과정으로 바로 연결할 때) */
+  if (/^#c\d+$/.test(location.hash)) { var dd=document.querySelector(location.hash); if(dd && dd.tagName==='DETAILS'){ dd.open=true; dd.scrollIntoView(); } }
+
+  /* 위쪽 메뉴 색 */
+  var bar = document.getElementById('topbar'), hero = document.querySelector('.hero');
+  function onScroll(){ bar.classList.toggle('solid', window.scrollY > hero.offsetHeight - 70); }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  /* 휴대폰 고정 버튼: 첫 화면과 문의 칸에서는 숨김 (같은 버튼이 이미 보이므로) */
+  var sticky = document.getElementById('stickyCta');
+  if ('IntersectionObserver' in window) {
+    var seen = {};
+    var so = new IntersectionObserver(function(es){ es.forEach(function(e){ seen[e.target.id||'hero'] = e.isIntersecting; }); sticky.classList.toggle('hide', !!(seen.hero || seen.contact)); });
+    so.observe(hero); so.observe(document.getElementById('contact'));
+  }
+
+  /* 나타나기 */
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  window.addEventListener('beforeprint', function(){ document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); }); document.querySelectorAll('details').forEach(function(d){ d.open=true; }); });
+
+  /* 연결망 배경 */
+  function Network(canvas){
+    var ctx=canvas.getContext('2d'), nodes=[], w=0, h=0, dpr=1, running=false, raf=0, LINK=150;
+    function resize(){ var r=canvas.getBoundingClientRect(); dpr=Math.min(window.devicePixelRatio||1,2); w=r.width; h=r.height; canvas.width=Math.round(w*dpr); canvas.height=Math.round(h*dpr); ctx.setTransform(dpr,0,0,dpr,0,0);
+      var count=Math.max(14,Math.min(60,Math.round(w*h/16000))); nodes=[];
+      for(var i=0;i<count;i++) nodes.push({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25,r:Math.random()<.18?3.2:1.8,hub:Math.random()<.18});
+      draw(); }
+    function draw(){ ctx.clearRect(0,0,w,h);
+      for(var i=0;i<nodes.length;i++){ var a=nodes[i]; for(var j=i+1;j<nodes.length;j++){ var b=nodes[j],dx=a.x-b.x,dy=a.y-b.y,d=Math.sqrt(dx*dx+dy*dy); if(d<LINK){ ctx.strokeStyle='rgba(140,190,230,'+(0.22*(1-d/LINK)).toFixed(3)+')'; ctx.lineWidth=1; ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke(); } } }
+      for(var k=0;k<nodes.length;k++){ var n=nodes[k]; ctx.fillStyle=n.hub?'rgba(60,200,180,.85)':'rgba(200,220,245,.55)'; ctx.beginPath(); ctx.arc(n.x,n.y,n.r,0,Math.PI*2); ctx.fill(); } }
+    function step(){ for(var i=0;i<nodes.length;i++){ var n=nodes[i]; n.x+=n.vx; n.y+=n.vy; if(n.x<-10)n.x=w+10; else if(n.x>w+10)n.x=-10; if(n.y<-10)n.y=h+10; else if(n.y>h+10)n.y=-10; } draw(); raf=requestAnimationFrame(step); }
+    this.start=function(){ if(running||reduceMotion) return; running=true; raf=requestAnimationFrame(step); };
+    this.stop=function(){ running=false; cancelAnimationFrame(raf); };
+    resize(); var t; window.addEventListener('resize', function(){ clearTimeout(t); t=setTimeout(resize,150); });
+  }
+  document.querySelectorAll('[data-net]').forEach(function(c){
+    var net=new Network(c);
+    if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ es.forEach(function(e){ e.isIntersecting?net.start():net.stop(); }); }).observe(c);
+    else net.start();
+  });
+})();
+</script>
+</body>
+</html>
