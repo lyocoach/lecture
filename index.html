@@ -146,6 +146,18 @@ button{font:inherit;color:inherit}
 .pcard h4 .ico{font-size:20px}
 .pcard p{font-size:16.5px}
 .pcard p small{display:block;font-size:15px;color:var(--muted)}
+.about-lead{margin-top:16px;font-size:17.5px;line-height:1.75;max-width:640px}
+.about-lead b{color:var(--accent-ink)}
+.tbox{display:flex;gap:16px;align-items:center}
+.tbox p{font-size:16px}
+.tcover{flex:0 0 92px;height:130px;border-radius:4px 6px 6px 4px;background:linear-gradient(90deg,#0b1b33 0 8px,#13284a 8px);color:#e9d8a6;padding:12px 8px 10px 14px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 10px 22px rgba(11,27,51,.22);font-size:9px;line-height:1.35;text-align:center}
+.tcover i{font-style:normal;letter-spacing:.08em}
+.tcover b{font-size:10.5px;font-weight:700;color:#f4e7c0}
+.tcover em{font-style:normal;opacity:.9}
+.pcard .hist{display:grid;gap:9px}
+.pcard .hist li{font-size:16.5px;line-height:1.5;padding-left:14px;position:relative}
+.pcard .hist li::before{content:"";position:absolute;left:0;top:.7em;width:5px;height:5px;border-radius:50%;background:var(--accent-ink)}
+.pcard .hist li small{display:block;font-size:15px;color:var(--muted)}
 .pcard .thesis{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:16px}
 .certs{margin-top:14px;padding:22px;border:1px solid var(--line);border-radius:18px;background:#fff}
 .certs > h4{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--accent-ink);letter-spacing:.04em}
@@ -156,6 +168,9 @@ button{font:inherit;color:inherit}
 .cgroup li:last-child{border-bottom:0}
 .cgroup li span{flex:none;font-size:14px;color:var(--muted);text-align:right}
 .cetc{margin-top:14px;font-size:15px;color:var(--muted)}
+.cetc summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--accent-ink)}
+.cetc[open] summary{margin-bottom:4px}
+.cetc .cgroup li{color:var(--ink,inherit)}
 .small-note{margin-top:14px;font-size:14.5px;color:var(--muted)}
 .history{margin-top:30px;border-top:2px solid var(--ink)}
 .history li{display:grid;grid-template-columns:120px 1fr 1.2fr;gap:16px;padding:16px 4px;border-bottom:1px solid var(--line);font-size:17px}
@@ -338,7 +353,7 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
     <a href="#field">현장</a>
     <a href="#process">진행 방식</a>
     <a href="#summary">한눈 요약</a>
-    <a href="#about">강사</a>
+    <a href="#about">강사 소개</a>
     <a href="#faq">자주 묻는 질문</a>
   </nav>
   <a class="btn btn-accent top-cta" href="#contact">교육 문의</a>
@@ -592,8 +607,9 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
     <div class="wrap about">
       <div class="mark reveal" aria-hidden="true"><canvas class="net" data-net></canvas><b>LY<span>O</span></b></div>
       <div class="about-text">
-        <p class="kicker reveal">INSTRUCTOR</p>
-        <h2 id="aboutTitle" class="reveal" style="--d:.06s">리오 코치<small>리오의 조직연구소</small></h2>
+        <p class="kicker reveal">강사 소개</p>
+        <h2 id="aboutTitle" class="reveal" style="--d:.06s">리오 코치<small>리오의 조직연구소 소장</small></h2>
+        <p class="about-lead reveal" style="--d:.08s">SKT 그룹사 코치·HRD 담당을 거쳐 기업 HR·교육 현장에서 15년 차, 누적 10,000시간을 강의했습니다. 지금은 대학·협회·기업의 초청을 받아 리더십·조직문화, 소통, AI 활용을 가르칩니다. 한양대학교 생성형 AI 초청 강연, 주한미국대사관 포럼 초청 특강처럼 대상이 달라도 <b>그날 바로 써먹는 내용</b>으로 강의합니다.</p>
         <ul class="about-list">
           <li class="reveal" style="--d:.1s"><svg class="ico"><use href="#i-target"/></svg>집중 분야: 리더십·조직문화, 소통·스피치, 채용·면접, AI 활용</li>
           <li class="reveal" style="--d:.14s"><svg class="ico"><use href="#i-hand"/></svg>원칙: 현장에서 바로 쓸 수 있는 내용만 담습니다</li>
@@ -609,9 +625,31 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
       </ul>
       <div class="profile">
         <div class="pcard reveal">
+          <h4><svg class="ico"><use href="#i-target"/></svg>경력 · 활동</h4>
+          <ul class="hist">
+            <li>현) 리오의 조직연구소 소장</li>
+            <li>현) 경기도 소재 공동주택 공동체 활성화 이사</li>
+            <li>전) SKT 그룹사 코치 &amp; HRD 담당<small>누적 강의 10,000시간 · AI 업무 혁신 교육 2,500명 · 핵심인재 리더십 교육</small></li>
+            <li>H사(대기업 자동차 부품사) 안전교육 파트너</li>
+          </ul>
+        </div>
+        <div class="pcard reveal" style="--d:.06s">
+          <h4><svg class="ico"><use href="#i-hand"/></svg>주요 출강 · 특강</h4>
+          <ul class="hist">
+            <li>한양대학교 BK21 BK-TED<small>생성형 AI 초청 강연</small></li>
+            <li>한양대학교 이야기 한마당<small>'선배와의 대화' 초청 연사</small></li>
+            <li>주한미국대사관 Alumni Mentorship Forum<small>초청 특강</small></li>
+            <li>콘텐츠 산업 협회 인력 양성 과정<small>신입사원 비즈니스 교육</small></li>
+            <li>경기도 소재 공동주택 관리 종사자<small>스트레스 관리 교육 (재능기부)</small></li>
+            <li>기업 핵심인재<small>리더십 · 코칭 교육</small></li>
+          </ul>
+        </div>
+      </div>
+      <div class="profile">
+        <div class="pcard reveal">
           <h4><svg class="ico"><use href="#i-years"/></svg>학력 · 학위논문</h4>
           <p>한양대학교 상담심리대학원<small>HRD(조직심리&amp;인재개발) 석사 졸업</small></p>
-          <p class="thesis">학위논문 「코칭리더십이 직무열의에 미치는 영향: 자기효능감의 매개효과와 조직지원인식의 조절효과」</p>
+          <div class="thesis tbox"><div class="tcover" aria-hidden="true"><i>석사학위논문</i><b>코칭리더십이<br>직무열의에<br>미치는 영향</b><em>한양대학교<br>상담심리대학원</em></div><p>학위논문<br>「코칭리더십이 직무열의에 미치는 영향: 자기효능감의 매개효과와 조직지원인식의 조절효과」</p></div>
         </div>
         <div class="pcard reveal" style="--d:.06s">
           <h4><svg class="ico"><use href="#i-book"/></svg>저서</h4>
@@ -643,7 +681,23 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
             <li>도로교통안전관리자 (국가자격)<span>한국교통안전공단 · 2023</span></li>
           </ul></div>
         </div>
-        <p class="cetc">그 밖에 운전·건설기계 등 현장 자격 다수</p>
+        <details class="cetc"><summary>그 밖에 운전·건설기계 등 현장 자격 보기 ▾</summary>
+          <div class="cgrid">
+            <div class="cgroup"><h5>운전 · 운송</h5><ul>
+              <li>1종 대형 운전면허<span>2021</span></li>
+              <li>1종 특수 운전면허 (소형견인차 · 구난차)<span>2021</span></li>
+              <li>택시운전자격 (서울 · 경기)<span>2022</span></li>
+              <li>버스운전 자격<span>2021</span></li>
+              <li>화물운송 종사자격<span>2021</span></li>
+            </ul></div>
+            <div class="cgroup"><h5>건설기계 · 정비</h5><ul>
+              <li>굴착기운전기능사 (국가기술자격)<span>2021</span></li>
+              <li>지게차운전기능사 (국가기술자격)<span>2021</span></li>
+              <li>건설기계조종사면허 (굴삭기 · 지게차)<span>2021</span></li>
+              <li>자동차정비기능사 (국가기술자격)<span>2022</span></li>
+            </ul></div>
+          </div>
+        </details>
       </div>
     </div>
   </section>
