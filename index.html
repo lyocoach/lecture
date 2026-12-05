@@ -197,6 +197,21 @@ button{font:inherit;color:inherit}
 .brief table{width:100%;border-collapse:collapse;font-size:16.5px}
 .brief th,.brief td{text-align:left;vertical-align:top;padding:15px 24px;border-bottom:1px solid var(--line)}
 .brief tr:last-child th,.brief tr:last-child td{border-bottom:0}
+.brief td{line-height:1.6}
+.bf-lead{font-size:17.5px}
+.bf-list{margin:8px 0 0;padding-left:1.1em}
+.bf-list li{margin:3px 0}
+.bf-list li::marker{color:var(--accent-ink)}
+.bf-groups{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.bf-groups>div{background:var(--accent-soft);border-radius:12px;padding:12px 14px}
+.bf-groups dt{font-weight:800;color:var(--accent-ink);font-size:15px;margin-bottom:6px}
+.bf-groups dd{margin:0;line-height:1.75}
+.bf-groups small{display:block;font-size:13.5px;color:#667;margin-top:2px}
+.bf-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.bf-chips li{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:15px;background:#fff}
+.bf-steps{margin:0;padding-left:1.3em}
+.bf-steps li{margin:4px 0}
+.bf-steps li::marker{font-weight:800;color:var(--accent-ink)}
 .brief th{width:150px;color:var(--accent-ink);font-weight:700;white-space:nowrap}
 .copied{font-size:14px;color:var(--accent-ink);font-weight:700;min-height:1em}
 
@@ -655,13 +670,34 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
           </div>
         </div>
         <table id="briefTable">
-          <tr><th>교육 기관</th><td>리오의 조직연구소 (강사: 리오 코치, 기업 HR·교육 현장 15년 차, 누적 강의 10,000시간+·수료생 10,000명+, 안전·코칭·HRD·심리 분야 자격 25여 개(KAC 인증코치·산업안전기사 등))</td></tr>
-          <tr><th>과정</th><td>[리더십·조직문화] ① 신임 팀장 첫 90일 리더십(가칭) ② 리더를 위한 스트레스 관리 ③ 팀빌딩·조직 내 소통 워크숍 [소통·스피치·매너] ④ 비즈니스 에티켓과 존중의 선 ⑤ 보이스·스피치 [채용·면접] ⑥ 면접관 교육 ⑦ 면접자 교육 [AI 활용 · 비개발자 기초] ⑧ AI 기초 ⑨ Claude 기초 ⑩ AI 활용 프레젠테이션 [안전문화] ⑪ 안전문화·안전소통(가칭, 법정 안전보건교육 아님)</td></tr>
-          <tr><th>대상</th><td>신임·중간 관리자(팀장·파트장·점장), 팀·부서 단위, 전 직원, 보고·발표가 많은 직원, AI를 처음 쓰는 비개발자, 면접관·인사 담당자, 취업·이직 준비자, 현장 리더·작업자</td></tr>
-          <tr><th>시간·형태</th><td>90분~2시간 특강, 반일·1일 워크숍, 리더십 과정은 90일 프로그램(사전 진단·워크숍·그룹 코칭·사후 점검)까지 선택</td></tr>
-          <tr><th>진행 방식</th><td>사전 협의로 조직 상황을 듣고 내용 조정 → 설명은 필요한 만큼, 대부분 실습 → 참가자별 '내일부터 바꿀 한 가지' → 형태에 따라 실천 점검·결과 보고</td></tr>
-          <tr><th>비용</th><td>규모·인원·시간·형태에 따라 상담 후 견적</td></tr>
-          <tr><th>문의</th><td>교육 문의서(구글폼), 카카오톡 채널 또는 메일 lyocoach.lab@gmail.com</td></tr>
+          <tr><th>교육 기관</th><td><b class="bf-lead">리오의 조직연구소</b> · 강사 리오 코치
+            <ul class="bf-list">
+              <li>기업 HR·교육 현장 15년 차</li>
+              <li>누적 강의 10,000시간+ · 수료생 10,000명+</li>
+              <li>안전·코칭·HRD·심리 분야 자격 25여 개 (KAC 인증코치·산업안전기사 등)</li>
+            </ul></td></tr>
+          <tr><th>과정</th><td>
+            <dl class="bf-groups">
+              <div><dt>리더십·조직문화</dt><dd>① 신임 팀장 첫 90일 리더십(가칭)<br>② 리더를 위한 스트레스 관리<br>③ 팀빌딩·조직 내 소통 워크숍</dd></div>
+              <div><dt>소통·스피치·매너</dt><dd>④ 비즈니스 에티켓과 존중의 선<br>⑤ 보이스·스피치</dd></div>
+              <div><dt>채용·면접</dt><dd>⑥ 면접관 교육<br>⑦ 면접자 교육</dd></div>
+              <div><dt>AI 활용 · 비개발자 기초</dt><dd>⑧ AI 기초<br>⑨ Claude 기초<br>⑩ AI 활용 프레젠테이션</dd></div>
+              <div><dt>안전문화</dt><dd>⑪ 안전문화·안전소통(가칭)<small>법정 안전보건교육 아님</small></dd></div>
+            </dl></td></tr>
+          <tr><th>대상</th><td><ul class="bf-chips"><li>신임·중간 관리자</li><li>팀·부서 단위</li><li>전 직원</li><li>보고·발표가 많은 직원</li><li>AI를 처음 쓰는 비개발자</li><li>면접관·인사 담당자</li><li>취업·이직 준비자</li><li>현장 리더·작업자</li></ul></td></tr>
+          <tr><th>시간·형태</th><td><ul class="bf-list">
+              <li>90분~2시간 특강</li>
+              <li>반일·1일 워크숍</li>
+              <li>리더십 90일 프로그램 (사전 진단 → 워크숍 → 그룹 코칭 → 사후 점검)</li>
+            </ul></td></tr>
+          <tr><th>진행 방식</th><td><ol class="bf-steps">
+              <li>사전 협의로 조직 상황을 듣고 내용 조정</li>
+              <li>설명은 필요한 만큼, 대부분 실습</li>
+              <li>참가자별 '내일부터 바꿀 한 가지'</li>
+              <li>형태에 따라 실천 점검·결과 보고</li>
+            </ol></td></tr>
+          <tr><th>비용</th><td>규모·인원·시간·형태에 따라 <b>상담 후 견적</b></td></tr>
+          <tr><th>문의</th><td>교육 문의서(구글폼) · 카카오톡 채널 · 메일 <b>lyocoach.lab@gmail.com</b></td></tr>
         </table>
       </div>
     </div>
@@ -841,7 +877,10 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
   }
   document.getElementById('copyMail').addEventListener('click', function(){ var b=this; copy(MAIL, function(){ b.textContent='복사됨'; setTimeout(function(){ b.textContent='주소 복사'; },1600); }); });
   document.getElementById('copyBrief').addEventListener('click', function(){
-    var rows = Array.prototype.map.call(document.querySelectorAll('#briefTable tr'), function(tr){ return '■ ' + tr.cells[0].textContent + ': ' + tr.cells[1].textContent; });
+    var rows = Array.prototype.map.call(document.querySelectorAll('#briefTable tr'), function(tr){ var v = tr.cells[1].innerText.trim().split(/
++/).map(function(x){return x.trim();}).filter(Boolean); return '■ ' + tr.cells[0].textContent + (v.length>1 ? '
+  - ' + v.join('
+  - ') : ': ' + v[0]); });
     var text = '[리오의 조직연구소 교육 개요]\n' + rows.join('\n') + '\n자세히 보기: ' + location.href.split('#')[0];
     copy(text, function(){ var m=document.getElementById('copyMsg'); m.textContent='복사했습니다'; setTimeout(function(){ m.textContent=''; },1800); });
   });
