@@ -359,6 +359,23 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
 @media (max-width:900px){.team-grid{grid-template-columns:1fr 1fr}.tm.lead{grid-column:1/-1;grid-row:auto}.tm.lead .ph{aspect-ratio:16/11}}
 @media (max-width:560px){.team-grid{grid-template-columns:1fr 1fr;gap:12px}.tm .tx{padding:12px}.tm b{font-size:16px}.tm span.d{font-size:13.5px}}
 @media (prefers-reduced-motion:reduce){.tm.lead .ph::after,.tm.lead .ph img{animation:none}}
+.org-top{display:flex;justify-content:center}
+.org-node{border-radius:16px;padding:14px 22px;text-align:center;border:1px solid var(--line);background:#fff}
+.org-node b{display:block;font-size:18px;color:var(--navy)}
+.org-node small{display:block;margin-top:4px;font-size:14px;color:var(--muted);line-height:1.5}
+.org-lead{display:flex;align-items:center;gap:14px;background:var(--navy);border-color:var(--navy);text-align:left;padding:12px 22px 12px 12px}
+.org-lead img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid #E9C46A}
+.org-lead b{color:#fff}.org-lead small{color:rgba(255,255,255,.75)}
+.org-line{width:2px;height:22px;background:var(--accent-ink);margin:0 auto}
+.org-sec{max-width:300px;margin:0 auto;background:var(--accent-soft);border-color:#BFE9E2}
+.org-sec b{color:var(--accent-ink)}
+.org-branch{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.org-branch::before{content:"";position:absolute;top:-12px;left:16.66%;right:16.66%;height:2px;background:var(--accent-ink)}
+.org-branch .org-node{position:relative}
+.org-branch .org-node::before{content:"";position:absolute;top:-12px;left:50%;width:2px;height:12px;background:var(--accent-ink)}
+.org-sec-line{width:2px;height:10px;background:var(--accent-ink);margin:0 auto}
+.org-cap{margin-top:22px;text-align:center;font-size:16px;font-weight:600;color:var(--ink)}
+@media (max-width:640px){.org-branch{grid-template-columns:1fr;gap:12px;margin-top:12px}.org-branch::before{display:none}.org-branch .org-node::before{display:none}.org-lead{width:100%;justify-content:center}}
 </style>
 <script>if(location.search.indexOf('noanim')<0) document.documentElement.classList.add('js');</script>
 </head>
@@ -656,8 +673,29 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
         <div class="tm reveal" style="--d:.12s"><div class="ph"><img src="img/team-2.jpg" alt="AI 팀원 가상 인물 사진: 맞춤 교안" loading="lazy"></div><div class="tx"><span class="tag">AI 팀원</span><b>맞춤 교안</b><span class="d">조직의 사례와 용어로 교안·실습지를 만듭니다</span></div></div>
         <div class="tm reveal" style="--d:.18s"><div class="ph"><img src="img/team-3.jpg" alt="AI 팀원 가상 인물 사진: 품질 검수" loading="lazy"></div><div class="tx"><span class="tag">AI 팀원</span><b>품질 검수</b><span class="d">사실·출처와 표현을 다른 눈으로 다시 확인합니다</span></div></div>
         <div class="tm reveal" style="--d:.24s"><div class="ph"><img src="img/team-4.jpg" alt="AI 팀원 가상 인물 사진: 효과 측정" loading="lazy"></div><div class="tx"><span class="tag">AI 팀원</span><b>효과 측정</b><span class="d">교육 전후 변화와 현업 적용을 정리해 보고합니다</span></div></div>
+        <div class="tm reveal" style="--d:.3s"><div class="ph"><span class="ph-ico" aria-hidden="true"><svg class="ico"><use href="#i-form"/></svg></span></div><div class="tx"><span class="tag">AI 팀원</span><b>제안·일정 조율</b><span class="d">문의 내용으로 제안서·견적 초안과 일정안을 준비합니다</span></div></div>
       </div>
       <p class="team-note reveal">AI 팀원 사진은 AI로 만든 가상 인물입니다. 고객사 자료는 동의 없이 AI에 넣지 않으며, 강의와 고객 응대는 리오 코치가 직접 합니다.</p>
+    </div>
+  </section>
+
+  <!-- 리오 코치의 AI 조직(12-06) -->
+  <section class="section alt" id="aiorg" aria-labelledby="aiorgTitle">
+    <div class="wrap">
+      <p class="kicker reveal">AI ORGANIZATION</p>
+      <h2 id="aiorgTitle" class="reveal" style="--d:.06s">리오 코치의 AI 조직</h2>
+      <div class="reveal" style="--d:.12s;margin-top:32px" role="group" aria-label="리오 코치의 AI 조직도">
+        <div class="org-top"><div class="org-node org-lead"><img src="img/team-lead.jpg" alt="리오 코치를 표현한 금빛 홀로그램 그림" loading="lazy"><div><b>리오 코치</b><small>판단과 강의</small></div></div></div>
+        <div class="org-line" aria-hidden="true"></div>
+        <div class="org-node org-sec"><b>비서실</b><small>일정·결정 정리</small></div>
+        <div class="org-line" aria-hidden="true"></div>
+        <div class="org-branch">
+          <div class="org-node"><b>연구소</b><small>교육개발 · 콘텐츠 · 사업개발</small></div>
+          <div class="org-node"><b>기술</b><small>AI 도구·자동화</small></div>
+          <div class="org-node"><b>경영지원</b><small>재무 · 법무</small></div>
+        </div>
+      </div>
+      <p class="org-cap reveal">AI 직원 20여 명이 역할을 나눠 준비하고, 판단과 강의는 리오 코치가 직접 합니다.</p>
     </div>
   </section>
 
