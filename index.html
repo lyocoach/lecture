@@ -129,10 +129,20 @@ button{font:inherit;color:inherit}
 .course-cta .btn{padding:11px 22px;font-size:16px}
 
 /* 현장 */
-.field{display:grid;grid-template-columns:repeat(3,minmax(0,320px));gap:14px;margin-top:34px}
+.field{margin-top:34px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.field::-webkit-scrollbar{display:none}
+.field-track{display:flex;gap:14px;width:max-content;padding:2px 0}
+.field figure{flex:none;width:300px;margin:0;cursor:zoom-in}
+.field figure:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .field figure{border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--line)}
 .field img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
-.field figcaption{padding:10px 14px;font-size:15px;font-weight:700}
+.field figcaption{padding:10px 14px;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.flb{position:fixed;inset:0;z-index:1000;background:rgba(5,12,25,.85);display:grid;place-items:center;padding:16px}
+.flb[hidden]{display:none}
+.flb figure{margin:0;width:min(480px,100%);background:#fff;border-radius:14px;overflow:hidden}
+.flb img{display:block;width:100%;height:auto;pointer-events:none;-webkit-user-drag:none}
+.flb figcaption{padding:10px 14px;font-size:15px;font-weight:700}
+.flb-x{position:absolute;top:10px;right:14px;background:transparent;border:0;color:#fff;font-size:32px;line-height:1;cursor:pointer}
 
 /* 강사 프로필 카드 */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
@@ -264,7 +274,6 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
   .grid{grid-template-columns:1fr}
   .course .body{grid-template-columns:1fr;padding:0 20px 24px}
   .forms{grid-template-columns:1fr}
-  .field{grid-template-columns:repeat(3,1fr)}
   .about{grid-template-columns:1fr;gap:32px}
   .mark{width:170px;margin:0 auto}
   .history li{grid-template-columns:1fr;gap:2px}
@@ -305,7 +314,7 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
   .course .one{font-size:15.5px}
   .course .body{padding:0 16px 20px}
   .course .body p,.course .body li{font-size:16px}
-  .field{grid-template-columns:1fr 1fr;gap:10px}.field figure:last-child:nth-child(odd){grid-column:1/-1}
+  .field-track{gap:10px}.field figure{width:165px}
   .brief th,.brief td{display:block;width:auto;padding:10px 16px}
   .brief th{padding-bottom:0;border-bottom:0}
   .brief table{font-size:16px}
@@ -385,7 +394,7 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
 [data-chat].chat{cursor:pointer}
 [data-chat].chat:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .org-head.chat .org-av,.org-mem li.chat img,.org-mem li.chat .om-ph{transition:transform .2s ease,box-shadow .2s ease}
-.org-head.chat:hover .org-av,.org-mem li.chat:hover img,.org-mem li.chat:hover .om-ph{transform:scale(1.08);box-shadow:0 0 0 3px var(--accent-soft)}
+
 .aic-ph{width:min(34vw,150px);aspect-ratio:4/5;border-radius:12px;flex:none;display:grid;place-items:center;font-size:44px;font-weight:800;background:rgba(255,255,255,.08);color:var(--accent)}
 .aic-ph[hidden],.aic-top img[hidden]{display:none}
 .aic-role{margin:0 0 4px;font-size:13.5px;color:rgba(255,255,255,.85)}
@@ -412,6 +421,17 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
 .aic-qs button:hover:not(:disabled){border-color:var(--accent)}
 .aic-qs button:disabled{opacity:.45;cursor:default}
 @media (max-width:560px){.aic-top img{width:96px}}
+/* 12-10 얼굴 누를 수 있음 표시 (말풍선 표시 + 떠오름 + 테두리) */
+.org-head.chat,.org-mem li.chat{position:relative}
+.org-head.chat::after,.org-mem li.chat::after{content:"";position:absolute;width:20px;height:20px;border-radius:50%;background:var(--accent-ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M5 4h14a2.5 2.5 0 0 1 2.5 2.5v8A2.5 2.5 0 0 1 19 17h-8l-5 4v-4H5a2.5 2.5 0 0 1-2.5-2.5v-8A2.5 2.5 0 0 1 5 4z'/%3E%3C/svg%3E") center/12px no-repeat;box-shadow:0 1px 4px rgba(0,0,0,.25);pointer-events:none}
+.org-head.chat::after{top:-2px;right:-4px}
+.org-mem li.chat::after{width:16px;height:16px;background-size:10px;top:-3px;left:calc(50% + 9px)}
+.org-head.chat .org-av,.org-mem li.chat img,.org-mem li.chat .om-ph{transition:transform .2s ease,box-shadow .2s ease}
+.org-head.chat:hover .org-av,.org-mem li.chat:hover img,.org-mem li.chat:hover .om-ph,.org-head.chat:focus-visible .org-av,.org-mem li.chat:focus-visible img,.org-mem li.chat:focus-visible .om-ph{transform:translateY(-3px);box-shadow:0 0 0 3px rgba(42,170,150,.35),0 6px 14px rgba(0,0,0,.18)}
+.chat-pulse .org-head.chat::after,.chat-pulse .org-mem li.chat::after{animation:chatPulse 1.4s ease-out 1}
+@keyframes chatPulse{0%{transform:scale(1)}35%{transform:scale(1.35);box-shadow:0 0 0 6px rgba(42,170,150,.35)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.chat-pulse .org-head.chat::after,.chat-pulse .org-mem li.chat::after{animation:none}.org-head.chat:hover .org-av,.org-mem li.chat:hover img,.org-mem li.chat:hover .om-ph{transform:none}}
+
 .aic-duty{margin:0;padding:10px 16px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13.5px;line-height:1.5;border-bottom:1px solid rgba(255,255,255,.1)}
 .aic-duty dt{color:var(--accent);font-weight:700;font-size:12.5px;padding-top:1px}
 .aic-duty dd{margin:0;color:rgba(255,255,255,.88)}
@@ -663,17 +683,17 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
       <p class="kicker reveal">FIELD</p>
       <h2 id="fieldTitle" class="reveal" style="--d:.06s">교육 현장</h2>
       <p class="lead reveal" style="--d:.12s">설명은 필요한 만큼만, 대부분의 시간은 참가자가 직접 말하고 써 보는 데 씁니다.</p>
-      <div class="field">
-        <figure class="reveal"><img src="img/field-1.jpg" alt="리더십·조직문화 교육 현장" width="480" height="360" loading="lazy"><figcaption>리더십·조직문화</figcaption></figure>
-        <figure class="reveal" style="--d:.05s"><img src="img/field-2.jpg" alt="비즈니스 에티켓 교육 현장" width="480" height="360" loading="lazy"><figcaption>비즈니스 에티켓</figcaption></figure>
-        <figure class="reveal" style="--d:.1s"><img src="img/field-3.jpg" alt="비즈니스 에티켓 교육 현장" width="480" height="360" loading="lazy"><figcaption>비즈니스 에티켓</figcaption></figure>
-        <figure class="reveal" style="--d:.15s"><img src="img/field-4.jpg" alt="스트레스 관리 교육 현장" width="480" height="360" loading="lazy"><figcaption>스트레스 관리</figcaption></figure>
-        <figure class="reveal" style="--d:.2s"><img src="img/field-5.jpg" alt="스트레스 관리 교육 실습" width="480" height="360" loading="lazy"><figcaption>스트레스 관리 실습</figcaption></figure>
-        <figure class="reveal" style="--d:.25s"><img src="img/field-6.jpg" alt="스트레스 관리 교육 현장" width="480" height="360" loading="lazy"><figcaption>스트레스 관리</figcaption></figure>
-        <figure class="reveal"><img src="img/real-hanyang.jpg" alt="한양대학교 온라인 강의 촬영 장면" width="480" height="360" loading="lazy"><figcaption>한양대학교 온라인 강의 (생성형 AI·파워포인트)</figcaption></figure>
-        <figure class="reveal" style="--d:.05s"><img src="img/real-skt.jpg" alt="SKT 유통망 직원 세일즈 교육 강연 장면" width="480" height="360" loading="lazy"><figcaption>SKT 유통망 직원 세일즈 교육</figcaption></figure>
-        <figure class="reveal" style="--d:.1s"><img src="img/real-follow.jpg" alt="제조 기업 팔로워십 교육 조별 실습 장면" width="480" height="360" loading="lazy"><figcaption>제조 기업 팔로워십 교육</figcaption></figure>
-      </div>
+      <div class="field reveal" role="region" aria-label="교육 현장 사진 (옆으로 넘겨 보기, 누르면 크게 보기)"><div class="field-track">
+        <figure tabindex="0"><img src="img/field-1.jpg" alt="리더십·조직문화 교육 현장" width="480" height="360" loading="lazy"><figcaption>리더십·조직문화</figcaption></figure>
+        <figure tabindex="0"><img src="img/field-2.jpg" alt="비즈니스 에티켓 교육 현장" width="480" height="360" loading="lazy"><figcaption>비즈니스 에티켓</figcaption></figure>
+        <figure tabindex="0"><img src="img/field-3.jpg" alt="비즈니스 에티켓 교육 현장" width="480" height="360" loading="lazy"><figcaption>비즈니스 에티켓</figcaption></figure>
+        <figure tabindex="0"><img src="img/field-4.jpg" alt="스트레스 관리 교육 현장" width="480" height="360" loading="lazy"><figcaption>스트레스 관리</figcaption></figure>
+        <figure tabindex="0"><img src="img/field-5.jpg" alt="스트레스 관리 교육 실습" width="480" height="360" loading="lazy"><figcaption>스트레스 관리 실습</figcaption></figure>
+        <figure tabindex="0"><img src="img/field-6.jpg" alt="스트레스 관리 교육 현장" width="480" height="360" loading="lazy"><figcaption>스트레스 관리</figcaption></figure>
+        <figure tabindex="0"><img src="img/real-hanyang.jpg" alt="한양대학교 온라인 강의 촬영 장면" width="480" height="360" loading="lazy"><figcaption>한양대학교 온라인 강의 (생성형 AI·파워포인트)</figcaption></figure>
+        <figure tabindex="0"><img src="img/real-skt.jpg" alt="SKT 유통망 직원 세일즈 교육 강연 장면" width="480" height="360" loading="lazy"><figcaption>SKT 유통망 직원 세일즈 교육</figcaption></figure>
+        <figure tabindex="0"><img src="img/real-follow.jpg" alt="제조 기업 팔로워십 교육 조별 실습 장면" width="480" height="360" loading="lazy"><figcaption>제조 기업 팔로워십 교육</figcaption></figure>
+      </div></div>
       <p class="small-note reveal">실제 교육 현장 사진입니다. 참가자를 알아볼 수 없도록 작게 싣고, 기관명은 동의를 받은 경우에만 밝힙니다.</p>
       <ul class="history reveal" style="--d:.12s" aria-label="최근 강의">
         <li><span class="when">2026 가을</span><span class="what">비즈니스 에티켓·AI 활용</span><span class="who">교육 기업 구성원</span></li>
@@ -712,8 +732,8 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
       <p class="kicker reveal">HOW I USE AX</p>
       <h2 id="aiorgTitle" class="reveal" style="--d:.06s">리오 코치의 AI 조직</h2>
       <p class="lead reveal" style="--d:.09s">리오 코치는 교육마다 역할을 나눈 AI 팀원에게 준비를 맡기고, 판단과 강의는 직접 합니다. AI 활용 과정에서 소개하는 일하는 방식을 먼저 실천하고 있습니다.</p>
-      <p class="org-hint reveal" style="--d:.1s">얼굴을 누르면 그 AI 직원과 대화를 체험할 수 있습니다 (미리 준비한 대화).</p>
-      <div class="reveal" style="--d:.12s;margin-top:32px" role="group" aria-label="리오 코치의 AI 조직도">
+      <p class="org-hint reveal" style="--d:.1s">얼굴을 누르면 맡기는 일을 보고 대화해 볼 수 있어요</p>
+      <div class="org-chart reveal" style="--d:.12s;margin-top:32px" role="group" aria-label="리오 코치의 AI 조직도">
         <div class="org-top"><div class="org-node org-lead"><img src="img/team-lead.jpg" alt="리오 코치를 표현한 금빛 홀로그램 그림" loading="lazy"><div><b>리오 코치</b><small>판단과 강의</small></div></div></div>
         <div class="org-line" aria-hidden="true"></div>
         <div class="org-node org-sec"><span class="org-head" data-chat="비서실장"><img class="org-av" src="img/org-sec.jpg" alt="AI 비서실장 가상 인물 사진" loading="lazy"></span><b>비서실</b><small>비서실장 · 일정·결정 정리</small><ul class="org-mem"><li data-chat="일정·보고"><img src="img/om-schedule.jpg" alt="" loading="lazy"><span>일정·보고</span></li><li data-chat="기록"><img src="img/om-record.jpg" alt="" loading="lazy"><span>기록</span></li></ul></div>
@@ -1003,6 +1023,62 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
     if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ es.forEach(function(e){ e.isIntersecting?net.start():net.stop(); }); }).observe(c);
     else net.start();
   });
+})();
+</script>
+<script>
+/* 12-10 교육 현장: 천천히 흐르는 한 줄 띠 + 누르면 크게 보기 (대표 선택 "띠로 바꿔줘요") */
+(function(){
+  'use strict';
+  var band = document.querySelector('.field'), track = band && band.querySelector('.field-track'); if (!track) return;
+  var orig = Array.prototype.slice.call(track.children);
+  orig.forEach(function(f){ var c = f.cloneNode(true); c.setAttribute('aria-hidden','true'); c.removeAttribute('tabindex'); var im = c.querySelector('img'); if (im) im.alt = ''; track.appendChild(c); });
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var LOOP_SEC = 50, pos = 0, last = 0, hold = false, touchT = 0, visible = true;
+  function half(){ return track.children[orig.length].offsetLeft - track.children[0].offsetLeft; }
+  function wrap(){ var h = half(); if (band.scrollLeft >= h) band.scrollLeft -= h; else if (band.scrollLeft <= 0 && !reduce) band.scrollLeft += h; }
+  band.addEventListener('scroll', function(){ if (hold || Date.now() < touchT) { wrap(); pos = band.scrollLeft; } });
+  band.addEventListener('mouseenter', function(){ hold = true; });
+  band.addEventListener('mouseleave', function(){ hold = false; pos = band.scrollLeft; });
+  band.addEventListener('focusin', function(){ hold = true; });
+  band.addEventListener('focusout', function(){ hold = false; pos = band.scrollLeft; });
+  band.addEventListener('touchstart', function(){ touchT = Date.now() + 2500; }, {passive:true});
+  band.addEventListener('touchend', function(){ touchT = Date.now() + 2500; }, {passive:true});
+  if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ visible = es[0].isIntersecting; }).observe(band);
+  function step(t){
+    var dt = last ? Math.min(t - last, 100) : 0; last = t;
+    if (!reduce && visible && !hold && Date.now() >= touchT && lb.hidden){
+      var h = half(); pos += h / LOOP_SEC * dt / 1000; if (pos >= h) pos -= h; band.scrollLeft = pos;
+    }
+    requestAnimationFrame(step);
+  }
+  /* 크게 보기 */
+  var lb = document.createElement('div'); lb.className = 'flb'; lb.hidden = true;
+  lb.setAttribute('role','dialog'); lb.setAttribute('aria-modal','true'); lb.setAttribute('aria-label','교육 현장 사진 크게 보기');
+  lb.innerHTML = '<button type="button" class="flb-x" aria-label="닫기">×</button><figure><img alt=""><figcaption></figcaption></figure>';
+  document.body.appendChild(lb);
+  var lbImg = lb.querySelector('img'), lbCap = lb.querySelector('figcaption'), back = null, downX = 0;
+  function openLb(f){
+    var im = f.querySelector('img'), k = Array.prototype.indexOf.call(track.children, f) % orig.length, src = orig[k].querySelector('img');
+    lbImg.src = im.src; lbImg.alt = src.alt; lbCap.textContent = f.querySelector('figcaption').textContent;
+    back = document.activeElement; lb.hidden = false; document.body.style.overflow = 'hidden'; lb.querySelector('.flb-x').focus({preventScroll:true});
+  }
+  function closeLb(){ lb.hidden = true; document.body.style.overflow = ''; if (back && back.focus) back.focus({preventScroll:true}); }
+  lb.addEventListener('click', function(e){ if (e.target === lb || e.target.classList.contains('flb-x')) closeLb(); });
+  lb.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !lb.hidden) closeLb(); });
+  band.addEventListener('pointerdown', function(e){ downX = e.clientX; });
+  band.addEventListener('click', function(e){ var f = e.target.closest('figure'); if (f && Math.abs(e.clientX - downX) < 8) openLb(f); });
+  band.addEventListener('keydown', function(e){ var f = e.target.closest && e.target.closest('figure'); if (f && (e.key === 'Enter' || e.key === ' ')){ e.preventDefault(); openLb(f); } });
+  requestAnimationFrame(step);
+})();
+</script>
+<script>
+/* 12-10 얼굴 누를 수 있음 표시: 조직도가 처음 보일 때 말풍선 표시를 한 번 살짝 깜빡임 */
+(function(){
+  var org = document.querySelector('.org-chart'); if (!org || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var io = new IntersectionObserver(function(es){ if (es[0].isIntersecting){ org.classList.add('chat-pulse'); io.disconnect(); } }, {threshold:.35});
+  io.observe(org);
 })();
 </script>
 <!-- 방문 통계(GoatCounter, 쿠키 없음) -->
