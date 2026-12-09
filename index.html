@@ -374,6 +374,12 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
 .org-branch .org-node{position:relative}
 .org-branch .org-node::before{content:"";position:absolute;top:-12px;left:50%;width:2px;height:12px;background:var(--accent-ink)}
 .org-sec-line{width:2px;height:10px;background:var(--accent-ink);margin:0 auto}
+.org-av{display:block;width:64px;height:64px;margin:0 auto 8px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--accent)}
+.org-mem{list-style:none;margin:12px 0 0;padding:10px 0 0;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px}
+.org-mem li{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12.5px;color:var(--muted);width:64px}
+.org-mem img,.org-mem .om-ph{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:1.5px solid var(--line)}
+.org-mem .om-ph{display:grid;place-items:center;background:var(--bg-alt);font-weight:700;color:var(--accent-ink)}
+.org-sec .org-mem{border-top-color:#BFE9E2}
 .org-cap{margin-top:22px;text-align:center;font-size:16px;font-weight:600;color:var(--ink)}
 @media (max-width:640px){.org-branch{grid-template-columns:1fr;gap:12px;margin-top:12px}.org-branch::before{display:none}.org-branch .org-node::before{display:none}.org-lead{width:100%;justify-content:center}}
 /* 12-09 AI 팀원 크게 보기 + 대화 체험판 */
@@ -696,7 +702,7 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
         <div class="tm reveal" style="--d:.12s"><div class="ph"><img src="img/team-2.jpg" alt="AI 팀원 가상 인물 사진: 맞춤 교안" loading="lazy"></div><div class="tx"><span class="tag">AI 팀원</span><b>맞춤 교안</b><span class="d">조직의 사례와 용어로 교안·실습지를 만듭니다</span></div></div>
         <div class="tm reveal" style="--d:.18s"><div class="ph"><img src="img/team-3.jpg" alt="AI 팀원 가상 인물 사진: 품질 검수" loading="lazy"></div><div class="tx"><span class="tag">AI 팀원</span><b>품질 검수</b><span class="d">사실·출처와 표현을 다른 눈으로 다시 확인합니다</span></div></div>
         <div class="tm reveal" style="--d:.24s"><div class="ph"><img src="img/team-4.jpg" alt="AI 팀원 가상 인물 사진: 효과 측정" loading="lazy"></div><div class="tx"><span class="tag">AI 팀원</span><b>효과 측정</b><span class="d">교육 전후 변화와 현업 적용을 정리해 보고합니다</span></div></div>
-        <div class="tm reveal" style="--d:.3s"><div class="ph"><span class="ph-ico" aria-hidden="true"><svg class="ico"><use href="#i-form"/></svg></span></div><div class="tx"><span class="tag">AI 팀원</span><b>제안·일정 조율</b><span class="d">문의 내용으로 제안서·견적 초안과 일정안을 준비합니다</span></div></div>
+        <div class="tm reveal" style="--d:.3s"><div class="ph"><img src="img/team-5.jpg" alt="AI 팀원 가상 인물 사진: 제안·일정 조율" loading="lazy"></div><div class="tx"><span class="tag">AI 팀원</span><b>제안·일정 조율</b><span class="d">문의 내용으로 제안서·견적 초안과 일정안을 준비합니다</span></div></div>
       </div>
       <p class="team-note reveal">AI 팀원 사진은 AI로 만든 가상 인물입니다. 고객사 자료는 동의 없이 AI에 넣지 않으며, 강의와 고객 응대는 리오 코치가 직접 합니다.</p>
     </div>
@@ -710,15 +716,15 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
       <div class="reveal" style="--d:.12s;margin-top:32px" role="group" aria-label="리오 코치의 AI 조직도">
         <div class="org-top"><div class="org-node org-lead"><img src="img/team-lead.jpg" alt="리오 코치를 표현한 금빛 홀로그램 그림" loading="lazy"><div><b>리오 코치</b><small>판단과 강의</small></div></div></div>
         <div class="org-line" aria-hidden="true"></div>
-        <div class="org-node org-sec"><b>비서실</b><small>일정·결정 정리</small></div>
+        <div class="org-node org-sec"><img class="org-av" src="img/org-sec.jpg" alt="AI 비서실장 가상 인물 사진" loading="lazy"><b>비서실</b><small>일정·결정 정리</small><ul class="org-mem"><li><img src="img/om-schedule.jpg" alt="" loading="lazy"><span>일정·보고</span></li><li><img src="img/om-record.jpg" alt="" loading="lazy"><span>기록</span></li></ul></div>
         <div class="org-line" aria-hidden="true"></div>
         <div class="org-branch">
-          <div class="org-node"><b>연구소</b><small>교육개발 · 콘텐츠 · 사업개발</small></div>
-          <div class="org-node"><b>기술</b><small>AI 도구·자동화</small></div>
-          <div class="org-node"><b>경영지원</b><small>재무 · 법무</small></div>
+          <div class="org-node"><img class="org-av" src="img/org-lab.jpg" alt="AI 연구소 실장 가상 인물 사진" loading="lazy"><b>연구소</b><small>교육을 설계하고 알립니다</small><ul class="org-mem"><li><img src="img/om-edu.jpg" alt="" loading="lazy"><span>교육개발팀</span></li><li><img src="img/om-content.jpg" alt="" loading="lazy"><span>콘텐츠팀</span></li><li><img src="img/om-biz.jpg" alt="" loading="lazy"><span>사업개발팀</span></li></ul></div>
+          <div class="org-node"><img class="org-av" src="img/org-tech.jpg" alt="AI 기술 실장을 표현한 홀로그램 그림" loading="lazy"><b>기술</b><small>AI 도구를 만듭니다</small><ul class="org-mem"><li><img src="img/om-auto.jpg" alt="" loading="lazy"><span>업무 자동화</span></li><li><img src="img/om-ui.jpg" alt="" loading="lazy"><span>화면·도구</span></li></ul></div>
+          <div class="org-node"><img class="org-av" src="img/org-mgmt.jpg" alt="AI 경영지원 실장 가상 인물 사진" loading="lazy"><b>경영지원</b><small>계약과 운영을 받칩니다</small><ul class="org-mem"><li><span class="om-ph" aria-hidden="true">재</span><span>재무</span></li><li><span class="om-ph" aria-hidden="true">법</span><span>법무</span></li></ul></div>
         </div>
       </div>
-      <p class="org-cap reveal">AI 직원 20여 명이 역할을 나눠 준비하고, 판단과 강의는 리오 코치가 직접 합니다.</p>
+      <p class="org-cap reveal">AI 직원들이 실과 팀으로 역할을 나눠 준비하고, 판단과 강의는 리오 코치가 직접 합니다.</p>
     </div>
   </section>
 
@@ -1028,6 +1034,14 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
        '성별·세대·직급에 대한 고정관념이나 과장된 표현이 없는지 따로 점검해요. 참가자가 불편할 수 있는 사례는 바꾸어 제안드립니다.'],
       ['회사 정보가 밖으로 나가지 않나요?',
        '고객사 이름과 내부 자료는 교안 외부 공개용 사례에 쓰지 않고, 동의 없이 AI에 넣지 않아요. 검수 단계에서 회사가 특정되는 정보가 남아 있는지도 한 번 더 확인합니다.']
+    ],
+    '제안·일정 조율': [
+      ['교육 문의를 남기면 어떻게 진행되나요?',
+       '남겨 주신 문의 내용으로 교육 목적·대상·인원·희망 일정을 정리하고, 맞는 과정 후보와 제안서 초안을 준비해요. 리오 코치가 내용을 확인한 뒤 담당자님께 연락드립니다.'],
+      ['견적은 어떻게 받나요?',
+       '과정 길이, 인원, 맞춤 교안 범위에 따라 견적 초안을 만들어요. 최종 금액과 조건은 리오 코치가 담당자님과 협의해서 정합니다.'],
+      ['일정 조율은 어떻게 하나요?',
+       '담당자님이 주신 희망 날짜와 리오 코치의 일정을 맞춰 가능한 날짜 2~3개를 제안드려요. 교안 준비 기간을 고려해 보통 2~3주 뒤 일정부터 잡습니다.']
     ],
     '효과 측정': [
       ['교육 효과를 어떻게 보여 주나요?',
