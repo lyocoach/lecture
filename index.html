@@ -230,6 +230,8 @@ button{font:inherit;color:inherit}
 .mark{position:relative;width:100%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 40%,#13305A,var(--navy) 70%);display:grid;place-items:center;box-shadow:0 0 0 6px #fff,0 0 0 8px var(--accent),0 24px 50px rgba(11,27,51,.18);overflow:hidden}
 .mark b{position:relative;color:#fff;font-size:48px;font-weight:800;letter-spacing:.04em}
 .mark b span{color:var(--accent)}
+.portrait{margin:0 auto;width:200px}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:28px;box-shadow:0 0 0 6px #fff,0 0 0 8px var(--accent),0 24px 50px rgba(11,27,51,.18)}
 .about-text h2 small{display:block;font-size:17px;font-weight:600;color:var(--muted);margin-top:6px;letter-spacing:0}
 .about-list{margin-top:20px;display:grid;gap:10px}
 .about-list li{display:flex;gap:12px;align-items:flex-start;font-size:17.5px}
@@ -276,6 +278,7 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
   .forms{grid-template-columns:1fr}
   .about{grid-template-columns:1fr;gap:32px}
   .mark{width:170px;margin:0 auto}
+  .portrait{width:180px}
   .history li{grid-template-columns:1fr;gap:2px}
   .checklist{grid-template-columns:1fr 1fr}
   .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);box-shadow:0 -6px 20px rgba(11,27,51,.12);transition:transform .3s var(--ease)}
@@ -815,7 +818,7 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
   <!-- 강사 -->
   <section class="section" id="about" aria-labelledby="aboutTitle">
     <div class="wrap about">
-      <div class="mark reveal" aria-hidden="true"><canvas class="net" data-net></canvas><b>LY<span>O</span></b></div>
+      <figure class="portrait reveal"><img src="img/instructor.jpg" alt="리오 코치" width="600" height="750" loading="lazy"></figure>
       <div class="about-text">
         <p class="kicker reveal">강사 소개</p>
         <h2 id="aboutTitle" class="reveal" style="--d:.06s">리오 코치<small>리오의 조직연구소 소장</small></h2>
