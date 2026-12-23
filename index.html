@@ -56,6 +56,14 @@ button{font:inherit;color:inherit}
 /* 첫 화면 */
 .hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0E2342 0%,var(--navy) 60%,#081428 100%);color:#fff;padding:140px 0 88px}
 .hero-inner{position:relative}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:48px;align-items:center}
+.hero-photo{width:clamp(240px,26vw,320px);margin:0;border-radius:24px;overflow:hidden;border:2px solid rgba(233,196,106,.75);box-shadow:0 24px 60px rgba(0,0,0,.45),0 0 0 8px rgba(233,196,106,.08)}
+.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:0}
+  .hero-photo{order:-1;width:150px;border-radius:18px;margin-bottom:18px;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+  .hero-photo img{aspect-ratio:1/1;object-position:50% 12%}
+}
 .eyebrow{color:var(--accent);font-weight:700;font-size:16px;letter-spacing:.04em}
 .hero h1{font-size:clamp(36px,6.4vw,66px);font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-top:14px}
 .hero h1 em{font-style:normal;color:var(--accent)}
@@ -488,12 +496,17 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
   <section class="hero" aria-labelledby="heroTitle">
     <canvas class="net" data-net aria-hidden="true"></canvas>
     <div class="wrap hero-inner">
+      <div class="hero-grid">
+      <div class="hero-text">
       <p class="eyebrow reveal">기업 · 기관 교육 의뢰 안내</p>
       <h1 id="heroTitle" class="reveal" style="--d:.08s">사람의 성장이<br><em>조직의 성장</em>이 되도록</h1>
       <p class="hero-line reveal" style="--d:.16s">리더십·소통·채용·AI 활용.<br>교육 다음 날, 일터가 달라지는 교육을 설계합니다.</p>
       <div class="actions reveal" style="--d:.22s">
         <a class="btn btn-accent btn-lg" href="#form" data-form><svg class="ico"><use href="#i-form"/></svg>교육 문의서 작성</a>
         <a class="btn btn-line btn-lg" href="#courses">과정 둘러보기</a>
+      </div>
+      </div>
+      <figure class="hero-photo reveal" style="--d:.12s"><img src="img/instructor.jpg" alt="리오 코치" width="600" height="750"></figure>
       </div>
       <ul class="trust">
         <li class="reveal" style="--d:.05s"><svg class="ico"><use href="#i-years"/></svg><b>15년 차</b><small>기업 HR·교육 현장</small></li>
@@ -752,7 +765,7 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
       <p class="lead reveal" style="--d:.09s">리오 코치는 교육마다 역할을 나눈 AI 팀원에게 준비를 맡기고, 판단과 강의는 직접 합니다. AI 활용 과정에서 소개하는 일하는 방식을 먼저 실천하고 있습니다.</p>
       <p class="org-hint reveal" style="--d:.1s">얼굴을 누르면 맡기는 일을 보고 대화해 볼 수 있어요</p>
       <div class="org-chart reveal" style="--d:.12s;margin-top:32px" role="group" aria-label="리오 코치의 AI 조직도">
-        <div class="org-top"><div class="org-node org-lead"><img src="img/team-lead.jpg" alt="리오 코치를 표현한 금빛 홀로그램 그림" loading="lazy"><div><b>리오 코치</b><small>판단과 강의</small></div></div></div>
+        <div class="org-top"><div class="org-node org-lead"><img src="img/lead-photo.jpg" alt="리오 코치" loading="lazy"><div><b>리오 코치</b><small>판단과 강의</small></div></div></div>
         <div class="org-line" aria-hidden="true"></div>
         <div class="org-node org-sec"><span class="org-head" data-chat="비서실장"><img class="org-av" src="img/org-sec.jpg" alt="AI 비서실장 가상 인물 사진" loading="lazy"></span><b>비서실</b><small>비서실장 · 일정·결정 정리</small><ul class="org-mem"><li data-chat="일정·보고"><img src="img/om-schedule.jpg" alt="" loading="lazy"><span>일정·보고</span></li><li data-chat="기록"><img src="img/om-record.jpg" alt="" loading="lazy"><span>기록</span></li></ul></div>
         <div class="org-line" aria-hidden="true"></div>
