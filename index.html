@@ -57,12 +57,14 @@ button{font:inherit;color:inherit}
 .hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0E2342 0%,var(--navy) 60%,#081428 100%);color:#fff;padding:140px 0 88px}
 .hero-inner{position:relative}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:48px;align-items:center}
-.hero-photo{width:clamp(240px,26vw,320px);margin:0;border-radius:24px;overflow:hidden;border:2px solid rgba(233,196,106,.75);box-shadow:0 24px 60px rgba(0,0,0,.45),0 0 0 8px rgba(233,196,106,.08)}
-.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.hero-photo{position:relative;width:clamp(280px,30vw,400px);margin:-24px 0 -52px;align-self:end;z-index:0}
+.hero-photo::before{content:"";position:absolute;left:50%;top:44%;width:120%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(233,196,106,.20) 0%,rgba(42,182,160,.12) 38%,rgba(42,182,160,0) 68%);pointer-events:none;z-index:-1}
+.hero-photo img{display:block;width:100%;height:auto;filter:drop-shadow(0 0 1px rgba(255,255,255,.35)) drop-shadow(0 0 18px rgba(233,196,106,.18)) drop-shadow(0 22px 34px rgba(0,0,0,.35))}
+.trust{position:relative;z-index:1}
 @media (max-width:860px){
   .hero-grid{grid-template-columns:1fr;gap:0}
-  .hero-photo{order:-1;width:150px;border-radius:18px;margin-bottom:18px;box-shadow:0 12px 30px rgba(0,0,0,.4)}
-  .hero-photo img{aspect-ratio:1/1;object-position:50% 12%}
+  .hero-photo{order:-1;width:160px;margin:0 0 14px;align-self:start}
+  .hero-photo::before{top:42%;width:130%}
 }
 .eyebrow{color:var(--accent);font-weight:700;font-size:16px;letter-spacing:.04em}
 .hero h1{font-size:clamp(36px,6.4vw,66px);font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-top:14px}
@@ -506,7 +508,7 @@ footer{padding:30px 0;text-align:center;font-size:14px;color:var(--muted)}
         <a class="btn btn-line btn-lg" href="#courses">과정 둘러보기</a>
       </div>
       </div>
-      <figure class="hero-photo reveal" style="--d:.12s"><img src="img/instructor.jpg" alt="리오 코치" width="600" height="750"></figure>
+      <figure class="hero-photo reveal" style="--d:.12s"><picture><source srcset="img/hero-cutout.webp" type="image/webp"><img src="img/hero-cutout.png" alt="리오 코치" width="640" height="777"></picture></figure>
       </div>
       <ul class="trust">
         <li class="reveal" style="--d:.05s"><svg class="ico"><use href="#i-years"/></svg><b>15년 차</b><small>기업 HR·교육 현장</small></li>
